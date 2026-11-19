@@ -28,6 +28,7 @@ Music teachers and music school owners at four stages:
 ## Working rules
 - Make focused changes and commit with clear messages. Push only when asked or when a task is finished.
 - Keep commented-out blocks (old contact form, hero stage card) unless told to delete them.
+- Never name New West Music on the site (copy, alt text, meta tags, structured data). Refer to it as "a 700-student music school I built" or "my own school". The background above is for context only.
 - Don't invent statistics, testimonials, credentials or client names. If copy needs a fact you don't have, leave a clear `TODO:` and ask.
 - Check every change at desktop and mobile widths (breakpoints at 1080px, 900px and 560px).
 
