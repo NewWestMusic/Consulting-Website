@@ -5,22 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Music School Consulting | Studio Ascent – Christian Bideau</title>
 <meta name="description" content="One-to-one consulting for music teachers and school owners. Simple systems and fair pricing from Christian Bideau, who built a 700-student music school.">
-<!-- TODO: once https://studioascentconsulting.com/ is live, replace https://consulting-website-rho.vercel.app/ here, in og:url, the JSON-LD below, robots.txt and sitemap.xml -->
-<!-- Kept on vercel.app until then: pointing canonical, og:url or JSON-LD at a domain that doesn't load can stop Google indexing the page and break shared links -->
-<link rel="canonical" href="https://consulting-website-rho.vercel.app/">
+<link rel="canonical" href="https://www.studioascentconsulting.com/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#405678">
 
 <!-- Open Graph / social sharing -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Studio Ascent">
 <meta property="og:locale" content="en_CA">
-<meta property="og:url" content="https://consulting-website-rho.vercel.app/">
+<meta property="og:url" content="https://www.studioascentconsulting.com/">
 <meta property="og:title" content="Music School Consulting | Studio Ascent – Christian Bideau">
 <meta property="og:description" content="One-to-one help from someone who built a 700-student music school. Simple systems that work, at a fair price. No programs, no group calls, no upsells.">
-<!-- TODO: replace with a purpose-made 1200x630 share image hosted on this site -->
-<meta property="og:image" content="https://newwestmusic.ca/wp-content/uploads/2017/09/alfonso_arnold-0991-e1506306883334.jpg">
-<meta property="og:image:alt" content="Christian Bideau, founder of Studio Ascent">
+<meta property="og:image" content="https://www.studioascentconsulting.com/images/og-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Christian Bideau with a group of music students after a recital">
 <!-- X/Twitter reads og:title, og:description and og:image; only the card size needs its own tag -->
 <meta name="twitter:card" content="summary_large_image">
 
@@ -31,24 +31,24 @@
   "@graph": [
     {
       "@type": "Person",
-      "@id": "https://consulting-website-rho.vercel.app/#christian",
+      "@id": "https://www.studioascentconsulting.com/#christian",
       "name": "Christian Bideau",
       "jobTitle": "Music school consultant",
-      "image": "https://newwestmusic.ca/wp-content/uploads/2017/09/alfonso_arnold-0991-e1506306883334.jpg",
-      "url": "https://consulting-website-rho.vercel.app/"
+      "image": "https://www.studioascentconsulting.com/images/christian.jpg",
+      "url": "https://www.studioascentconsulting.com/"
     },
     {
       "@type": "ProfessionalService",
-      "@id": "https://consulting-website-rho.vercel.app/#business",
+      "@id": "https://www.studioascentconsulting.com/#business",
       "name": "Studio Ascent",
       "description": "One-to-one consulting for music teachers and music school owners: going independent, hiring a first team of teachers, growing past 200–300 students, and refining a 500+ student operation.",
       "areaServed": [
         { "@type": "Country", "name": "Canada" },
         { "@type": "Country", "name": "United States" }
       ],
-      "url": "https://consulting-website-rho.vercel.app/",
-      "image": "https://newwestmusic.ca/wp-content/uploads/2017/09/alfonso_arnold-0991-e1506306883334.jpg",
-      "founder": { "@id": "https://consulting-website-rho.vercel.app/#christian" },
+      "url": "https://www.studioascentconsulting.com/",
+      "image": "https://www.studioascentconsulting.com/images/og-share.jpg",
+      "founder": { "@id": "https://www.studioascentconsulting.com/#christian" },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "New Westminster",
@@ -434,8 +434,11 @@
   #stages { background: var(--grey-light); }
   .stages-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    grid-template-columns: repeat(4, 1fr);
     gap: 24px;
+  }
+  @media (max-width: 1180px) {
+    .stages-grid { grid-template-columns: repeat(2, 1fr); }
   }
   .stage-card {
     background: var(--white);
@@ -1429,7 +1432,7 @@
     <div class="about-grid">
       <div class="about-image-block reveal">
         <div class="about-photo-placeholder">
-          <span><img src="https://newwestmusic.ca/wp-content/uploads/2017/09/alfonso_arnold-0991-e1506306883334.jpg" alt="Christian Bideau" loading="lazy"></span>
+          <span><img src="/images/christian.jpg" width="900" height="900" alt="Christian Bideau" loading="lazy"></span>
         </div>
         <p class="photo-name">Christian Bideau</p>
         <div class="about-accent-card">

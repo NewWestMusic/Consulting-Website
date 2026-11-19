@@ -4,7 +4,7 @@
 Marketing site for **Studio Ascent**, Christian Bideau's consulting practice for music teachers and music school owners. Christian founded New West Music (New Westminster, BC) and grew it to 700+ students; the site sells that experience as consulting.
 
 - Repo: https://github.com/NewWestMusic/Consulting-Website
-- Hosting: Vercel (deploys automatically on push to the main branch). Current URL: https://consulting-website-rho.vercel.app/
+- Hosting: Vercel (deploys automatically on push to the main branch). Live at https://www.studioascentconsulting.com/ (the bare domain redirects to www). The old https://consulting-website-rho.vercel.app/ address still serves the site; the canonical tag points search engines at the domain.
 - Stack: one static `index.html` with inline CSS and JS. No build step, no framework. Keep it that way unless asked.
 
 ## Audience
@@ -44,5 +44,4 @@ Known issues to fix:
 - Both portrait images use `loading="lazy"`; the hero image is above the fold and should load eagerly
 
 ## Open decisions
-- Domain name (not chosen yet)
 - Which keywords to target first (SEO audit in progress)
