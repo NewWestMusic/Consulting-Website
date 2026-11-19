@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://consulting-website-rho.vercel.app/sitemap.xml
