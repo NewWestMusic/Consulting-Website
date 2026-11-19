@@ -22,7 +22,7 @@ Music teachers and music school owners at four stages:
 
 ## Brand
 - Colors (CSS vars in `:root`): yellow `#FCBE1A`, grey-blue `#405678`, ink `#1A1F2E`, light grey `#EEF1F5`
-- Fonts: Newsreader (headings, weight 600 for h1–h4, 500 elsewhere), DM Sans (body), from Google Fonts
+- Fonts: Space Grotesk (headings and display numbers, CSS var `--display`; weight 600 for h1–h4, 500 elsewhere; no italic, so emphasis uses colour), DM Sans (body), from Google Fonts
 - Voice: first person ("I"), direct, practical, experience over theory. Canadian spelling ("enrolment").
 
 ## Working rules
