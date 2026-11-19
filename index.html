@@ -91,7 +91,7 @@
             "itemOffered": {
               "@type": "Service",
               "name": "The Full Ascent",
-              "description": "A full-scope one-to-one engagement built around one significant transformation, with custom deliverables and end-to-end support, priced per project."
+              "description": "A full-scope one-to-one engagement: custom systems designed and implemented with you, including admin workflows and automations, performance monitoring, marketing packages, and front-office training and procedures. Priced per project."
             }
           }
         ]
@@ -102,7 +102,7 @@
 </script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -111,11 +111,11 @@
     --yellow-light: #FEF3C7;
     --grey: #405678;
     --grey-light: #EEF1F5;
-    --grey-mid: #8898AA;
+    --grey-mid: #56677E; /* darkened from #8898AA to pass 4.5:1 on white and light grey */
     --white: #FFFFFF;
     --ink: #1A1F2E;
     --border: #E4E8EF;
-    --serif: 'DM Serif Display', Georgia, serif;
+    --serif: 'Newsreader', Georgia, serif;
     --sans: 'DM Sans', system-ui, sans-serif;
   }
 
@@ -142,6 +142,7 @@
   }
   .nav-logo {
     font-family: var(--serif);
+    font-weight: 500;
     font-size: 1.25rem;
     color: var(--grey);
     text-decoration: none;
@@ -223,6 +224,36 @@
     box-shadow: 0 20px 48px rgba(26,31,46,0.16);
     border: 8px solid rgba(255,255,255,0.92);
   }
+  .hero-portrait--group {
+    max-width: 600px;
+    aspect-ratio: 3 / 2;
+    object-position: center 30%;
+  }
+  /* Hero photo: framed link to About, slight zoom that grows on hover */
+  .hero-photo-link {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    overflow: hidden;
+    border-radius: 16px;
+    border: 8px solid rgba(255,255,255,0.92);
+    box-shadow: 0 20px 48px rgba(26,31,46,0.16);
+    cursor: pointer;
+  }
+  .hero-photo-link .hero-portrait {
+    max-width: none;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    transform: scale(1.08);
+    transition: transform 0.6s ease;
+  }
+  .hero-photo-link:hover .hero-portrait,
+  .hero-photo-link:focus-visible .hero-portrait { transform: scale(1.15); }
+  .hero-photo-link:focus-visible { outline: 3px solid var(--grey); outline-offset: 4px; }
+  @media (prefers-reduced-motion: reduce) {
+    .hero-photo-link .hero-portrait { transition: none; }
+  }
   .photo-name {
     font-family: var(--serif);
     font-size: clamp(1.35rem, 2.2vw, 1.75rem);
@@ -251,6 +282,7 @@
   }
   .hero h1 {
     font-family: var(--serif);
+    font-weight: 600;
     font-size: clamp(2.6rem, 4.5vw, 4rem);
     line-height: 1.1;
     color: var(--grey);
@@ -368,17 +400,24 @@
 
   /* ─── SECTION WRAPPER ─── */
   section { padding: 96px 5vw; }
+  section[id] { scroll-margin-top: 64px; } /* keep headings clear of the sticky nav when jumping to a section */
   .section-inner { max-width: 1200px; margin: 0 auto; }
   .section-header { max-width: 560px; margin-bottom: 60px; }
   .section-tag {
     font-size: 0.75rem; font-weight: 600;
     letter-spacing: 0.1em; text-transform: uppercase;
-    color: var(--yellow);
+    color: #8A5F00; /* dark gold: yellow text failed contrast on light backgrounds */
     margin-bottom: 12px;
-    display: block;
+    display: flex; align-items: center; gap: 10px;
+  }
+  .section-tag::before {
+    content: "";
+    width: 22px; height: 3px; border-radius: 2px;
+    background: var(--yellow);
   }
   .section-header h2 {
     font-family: var(--serif);
+    font-weight: 600;
     font-size: clamp(1.9rem, 3vw, 2.6rem);
     color: var(--grey);
     letter-spacing: -0.02em;
@@ -417,6 +456,7 @@
   .stage-card.featured .stage-card-accent { background: var(--yellow); }
   .stage-card-num {
     font-family: var(--serif);
+    font-weight: 500;
     font-size: 2.8rem;
     color: var(--border);
     line-height: 1;
@@ -525,6 +565,7 @@
   }
   .how-callout h3 {
     font-family: var(--serif);
+    font-weight: 600;
     font-size: 1.7rem;
     margin-bottom: 16px;
     line-height: 1.2;
@@ -540,6 +581,7 @@
   .callout-stat { display: flex; align-items: baseline; gap: 12px; }
   .callout-stat-num {
     font-family: var(--serif);
+    font-weight: 500;
     font-size: 2rem;
     color: var(--yellow);
     line-height: 1;
@@ -644,6 +686,7 @@
   .pricing-card.featured .pricing-tier { color: var(--grey); }
   .pricing-name {
     font-family: var(--serif);
+    font-weight: 500;
     font-size: 1.6rem;
     color: var(--grey);
     letter-spacing: -0.02em;
@@ -726,6 +769,7 @@
   .testimonial-card blockquote::before {
     content: '\201C';
     font-family: var(--serif);
+    font-weight: 500;
     font-size: 2.5rem;
     color: var(--yellow);
     line-height: 0;
@@ -814,6 +858,7 @@
   }
   .accent-card-num {
     font-family: var(--serif);
+    font-weight: 500;
     font-size: 2.5rem;
     color: var(--ink);
     line-height: 1;
@@ -825,6 +870,7 @@
   }
   .about-text h2 {
     font-family: var(--serif);
+    font-weight: 600;
     font-size: clamp(1.9rem, 2.5vw, 2.4rem);
     color: var(--grey);
     letter-spacing: -0.02em;
@@ -866,6 +912,7 @@
   }
   .contact-left h2 {
     font-family: var(--serif);
+    font-weight: 600;
     font-size: clamp(2rem, 3vw, 2.8rem);
     color: var(--white);
     letter-spacing: -0.02em;
@@ -886,10 +933,9 @@
   .contact-highlight-icon {
     width: 36px; height: 36px;
     border-radius: 8px;
-    background: rgba(255,255,255,0.08);
-    border: 1px solid rgba(255,255,255,0.12);
+    background: var(--white);
+    color: var(--grey);
     display: flex; align-items: center; justify-content: center;
-    font-size: 0.9rem;
     flex-shrink: 0;
   }
   .contact-highlight-text strong {
@@ -901,7 +947,7 @@
   }
   .contact-highlight-text span {
     font-size: 0.8rem;
-    opacity: 0.55;
+    opacity: 0.8;
   }
 
   .contact-form-card {
@@ -911,6 +957,7 @@
   }
   .contact-form-card h3 {
     font-family: var(--serif);
+    font-weight: 600;
     font-size: 1.4rem;
     color: var(--grey);
     margin-bottom: 6px;
@@ -984,6 +1031,7 @@
   }
   .footer-logo {
     font-family: var(--serif);
+    font-weight: 500;
     font-size: 1.1rem;
     color: var(--white);
     text-decoration: none;
@@ -1007,6 +1055,7 @@
   /* ─── RESPONSIVE ─── */
   @media (max-width: 1080px) {
     .hero-portrait { max-width: 440px; border-width: 6px; }
+    .hero-photo-link { max-width: 480px; border-width: 6px; }
   }
 
   @media (max-width: 900px) {
@@ -1037,6 +1086,7 @@
     .hero p { font-size: 1rem; margin-bottom: 28px; }
     .hero-actions { flex-direction: column; align-items: flex-start; gap: 14px; }
     .hero-portrait { border-width: 5px; border-radius: 14px; }
+    .hero-photo-link { border-width: 5px; border-radius: 14px; }
     .stages-grid { grid-template-columns: 1fr; }
     .form-row { grid-template-columns: 1fr; }
   }
@@ -1086,8 +1136,10 @@
       </div>
     </div>
     <div class="hero-media">
-      <!-- TODO: replace with recital photo (/images/recital.jpg) once photo consent is confirmed -->
-      <img class="hero-portrait" src="https://newwestmusic.ca/wp-content/uploads/2017/09/alfonso_arnold-0991-e1506306883334.jpg" alt="Christian Bideau, music school consultant" loading="eager" fetchpriority="high">
+      <!-- Recital photo: photo consent must be confirmed for every student pictured -->
+      <a href="#about" class="hero-photo-link" aria-label="About Christian Bideau">
+      <img class="hero-portrait hero-portrait--group" src="/images/recital.jpg" srcset="/images/recital-800.jpg 800w, /images/recital.jpg 1600w" sizes="(max-width: 900px) 100vw, 560px" width="1600" height="1068" alt="Christian Bideau with a group of music students after a recital" loading="eager" fetchpriority="high">
+      </a>
       <p class="photo-name">Christian Bideau</p>
     </div>
     <!-- <div class="hero-visual reveal">
@@ -1138,7 +1190,7 @@
     <div class="section-header reveal">
       <span class="section-tag">Who I help</span>
       <h2>Growth looks different at every stage. So does the help you need. </h2>
-      <p>The challenges that come with growth are predictable — but only if you've seen them before. I have. All of them</p>
+      <p>The challenges that come with growth are predictable — but only if you've seen them before. I have. All of them.</p>
     </div>
     <div class="stages-grid">
       <div class="stage-card reveal">
@@ -1216,7 +1268,7 @@
             <div class="how-step-icon">4</div>
             <div class="how-step-content">
               <h4>Break through and keep moving</h4>
-              <p>The goal isn't dependency — it's momentum. You leave with clarity, a plan, and the confidence to execute it.</p>
+              <p>The goal isn't dependency — it's momentum. You leave with a system running, not just a plan.</p>
             </div>
           </div>
         </div>
@@ -1277,7 +1329,7 @@
         <ul class="pricing-features">
           <li><span class="check">✓</span> 60-minute one-to-one video session</li>
           <li><span class="check">✓</span> Focused on your specific problem</li>
-          <li><span class="check">✓</span> Practical, actionable guidance</li>
+          <li><span class="check">✓</span> Leave with one clear fix to put in place this week</li>
           <li><span class="check">✓</span> Session notes sent after</li>
         </ul>
         <a href="#contact" class="pricing-cta">Enquire about hourly rate</a>
@@ -1291,9 +1343,9 @@
         <div class="pricing-divider"></div>
         <ul class="pricing-features">
           <li><span class="check">✓</span> 2 one-to-one video calls per month</li>
-          <li><span class="check">✓</span> Custom recommendations for your studio</li>
+          <li><span class="check">✓</span> Fixes for your enrolment, retention or staffing, not generic advice</li>
           <li><span class="check">✓</span> Unlimited email support</li>
-          <li><span class="check">✓</span> Resource templates and frameworks</li>
+          <li><span class="check">✓</span> The checklists and templates I use in my own school</li>
           <li><span class="check">✓</span> Progress tracking between sessions</li>
         </ul>
         <a href="#contact" class="pricing-cta">Get monthly consulting</a>
@@ -1302,14 +1354,15 @@
       <div class="pricing-card reveal">
         <div class="pricing-tier">Tier 3</div>
         <div class="pricing-name">The Full Ascent</div>
-        <div class="pricing-sub">A full-scope engagement built around one significant transformation — custom deliverables, end-to-end support, priced per project.</div>
+        <div class="pricing-sub">A full-scope, one-to-one engagement. I design the systems with you, help you put them in place, and stay until they run without me. Priced per project.</div>
         <div class="pricing-divider"></div>
         <ul class="pricing-features">
-          <li><span class="check">✓</span> One-to-one project scoping session</li>
-          <li><span class="check">✓</span> Regular check-ins throughout</li>
-          <li><span class="check">✓</span> Custom deliverables and plans</li>
-          <li><span class="check">✓</span> End-to-end support</li>
-          <li><span class="check">✓</span> Post-project follow-up</li>
+          <li><span class="check">✓</span> Custom solutions built around your school, not a template</li>
+          <li><span class="check">✓</span> Full implementation of systems, not just a plan</li>
+          <li><span class="check">✓</span> Admin workflows and automations for enrolment, billing and reminders</li>
+          <li><span class="check">✓</span> Performance monitoring: the few numbers worth checking every month</li>
+          <li><span class="check">✓</span> Marketing packages that have worked in my own school</li>
+          <li><span class="check">✓</span> Front-office training and written procedures for your admin team</li>
         </ul>
         <a href="#contact" class="pricing-cta">Discuss a project</a>
       </div>
@@ -1410,21 +1463,21 @@
       <p>Start with a free 15-minute call. We'll get clear on where you are, what's holding you back, and what would actually help. No pitch, just a conversation.</p>
       <div class="contact-highlights">
         <div class="contact-highlight">
-          <div class="contact-highlight-icon">📞</div>
+          <div class="contact-highlight-icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></div>
           <div class="contact-highlight-text">
             <strong>Free 15-min discovery call</strong>
             <span>No obligation, just clarity on next steps</span>
           </div>
         </div>
         <div class="contact-highlight">
-          <div class="contact-highlight-icon">⚡</div>
+          <div class="contact-highlight-icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg></div>
           <div class="contact-highlight-text">
             <strong>Quick response</strong>
             <span>I aim to reply within one business day</span>
           </div>
         </div>
         <div class="contact-highlight">
-          <div class="contact-highlight-icon">🎯</div>
+          <div class="contact-highlight-icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg></div>
           <div class="contact-highlight-text">
             <strong>Right fit first</strong>
             <span>If I'm not the best person to help, I'll say so</span>
