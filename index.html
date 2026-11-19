@@ -91,7 +91,7 @@
             "itemOffered": {
               "@type": "Service",
               "name": "The Full Ascent",
-              "description": "A full-scope one-to-one engagement built around one significant transformation, with custom deliverables and end-to-end support, priced per project."
+              "description": "A full-scope one-to-one engagement: custom systems designed and implemented with you, including admin workflows and automations, performance monitoring, marketing packages, and front-office training and procedures. Priced per project."
             }
           }
         ]
@@ -102,7 +102,7 @@
 </script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -115,7 +115,7 @@
     --white: #FFFFFF;
     --ink: #1A1F2E;
     --border: #E4E8EF;
-    --serif: 'DM Serif Display', Georgia, serif;
+    --serif: 'Newsreader', Georgia, serif;
     --sans: 'DM Sans', system-ui, sans-serif;
   }
 
@@ -142,6 +142,7 @@
   }
   .nav-logo {
     font-family: var(--serif);
+    font-weight: 500;
     font-size: 1.25rem;
     color: var(--grey);
     text-decoration: none;
@@ -223,6 +224,11 @@
     box-shadow: 0 20px 48px rgba(26,31,46,0.16);
     border: 8px solid rgba(255,255,255,0.92);
   }
+  .hero-portrait--group {
+    max-width: 600px;
+    aspect-ratio: 3 / 2;
+    object-position: center 30%;
+  }
   .photo-name {
     font-family: var(--serif);
     font-size: clamp(1.35rem, 2.2vw, 1.75rem);
@@ -251,6 +257,7 @@
   }
   .hero h1 {
     font-family: var(--serif);
+    font-weight: 600;
     font-size: clamp(2.6rem, 4.5vw, 4rem);
     line-height: 1.1;
     color: var(--grey);
@@ -379,6 +386,7 @@
   }
   .section-header h2 {
     font-family: var(--serif);
+    font-weight: 600;
     font-size: clamp(1.9rem, 3vw, 2.6rem);
     color: var(--grey);
     letter-spacing: -0.02em;
@@ -417,6 +425,7 @@
   .stage-card.featured .stage-card-accent { background: var(--yellow); }
   .stage-card-num {
     font-family: var(--serif);
+    font-weight: 500;
     font-size: 2.8rem;
     color: var(--border);
     line-height: 1;
@@ -525,6 +534,7 @@
   }
   .how-callout h3 {
     font-family: var(--serif);
+    font-weight: 600;
     font-size: 1.7rem;
     margin-bottom: 16px;
     line-height: 1.2;
@@ -540,6 +550,7 @@
   .callout-stat { display: flex; align-items: baseline; gap: 12px; }
   .callout-stat-num {
     font-family: var(--serif);
+    font-weight: 500;
     font-size: 2rem;
     color: var(--yellow);
     line-height: 1;
@@ -644,6 +655,7 @@
   .pricing-card.featured .pricing-tier { color: var(--grey); }
   .pricing-name {
     font-family: var(--serif);
+    font-weight: 500;
     font-size: 1.6rem;
     color: var(--grey);
     letter-spacing: -0.02em;
@@ -726,6 +738,7 @@
   .testimonial-card blockquote::before {
     content: '\201C';
     font-family: var(--serif);
+    font-weight: 500;
     font-size: 2.5rem;
     color: var(--yellow);
     line-height: 0;
@@ -814,6 +827,7 @@
   }
   .accent-card-num {
     font-family: var(--serif);
+    font-weight: 500;
     font-size: 2.5rem;
     color: var(--ink);
     line-height: 1;
@@ -825,6 +839,7 @@
   }
   .about-text h2 {
     font-family: var(--serif);
+    font-weight: 600;
     font-size: clamp(1.9rem, 2.5vw, 2.4rem);
     color: var(--grey);
     letter-spacing: -0.02em;
@@ -866,6 +881,7 @@
   }
   .contact-left h2 {
     font-family: var(--serif);
+    font-weight: 600;
     font-size: clamp(2rem, 3vw, 2.8rem);
     color: var(--white);
     letter-spacing: -0.02em;
@@ -911,6 +927,7 @@
   }
   .contact-form-card h3 {
     font-family: var(--serif);
+    font-weight: 600;
     font-size: 1.4rem;
     color: var(--grey);
     margin-bottom: 6px;
@@ -984,6 +1001,7 @@
   }
   .footer-logo {
     font-family: var(--serif);
+    font-weight: 500;
     font-size: 1.1rem;
     color: var(--white);
     text-decoration: none;
@@ -1086,8 +1104,8 @@
       </div>
     </div>
     <div class="hero-media">
-      <!-- TODO: replace with recital photo (/images/recital.jpg) once photo consent is confirmed -->
-      <img class="hero-portrait" src="https://newwestmusic.ca/wp-content/uploads/2017/09/alfonso_arnold-0991-e1506306883334.jpg" alt="Christian Bideau, music school consultant" loading="eager" fetchpriority="high">
+      <!-- Recital photo: photo consent must be confirmed for every student pictured -->
+      <img class="hero-portrait hero-portrait--group" src="/images/recital.jpg" srcset="/images/recital-800.jpg 800w, /images/recital.jpg 1600w" sizes="(max-width: 900px) 100vw, 560px" width="1600" height="1068" alt="Christian Bideau with a group of music students after a recital" loading="eager" fetchpriority="high">
       <p class="photo-name">Christian Bideau</p>
     </div>
     <!-- <div class="hero-visual reveal">
@@ -1216,7 +1234,7 @@
             <div class="how-step-icon">4</div>
             <div class="how-step-content">
               <h4>Break through and keep moving</h4>
-              <p>The goal isn't dependency — it's momentum. You leave with clarity, a plan, and the confidence to execute it.</p>
+              <p>The goal isn't dependency — it's momentum. You leave with a system running, not just a plan.</p>
             </div>
           </div>
         </div>
@@ -1277,7 +1295,7 @@
         <ul class="pricing-features">
           <li><span class="check">✓</span> 60-minute one-to-one video session</li>
           <li><span class="check">✓</span> Focused on your specific problem</li>
-          <li><span class="check">✓</span> Practical, actionable guidance</li>
+          <li><span class="check">✓</span> Leave with one clear fix to put in place this week</li>
           <li><span class="check">✓</span> Session notes sent after</li>
         </ul>
         <a href="#contact" class="pricing-cta">Enquire about hourly rate</a>
@@ -1291,9 +1309,9 @@
         <div class="pricing-divider"></div>
         <ul class="pricing-features">
           <li><span class="check">✓</span> 2 one-to-one video calls per month</li>
-          <li><span class="check">✓</span> Custom recommendations for your studio</li>
+          <li><span class="check">✓</span> Fixes for your enrolment, retention or staffing, not generic advice</li>
           <li><span class="check">✓</span> Unlimited email support</li>
-          <li><span class="check">✓</span> Resource templates and frameworks</li>
+          <li><span class="check">✓</span> The checklists and templates I use in my own school</li>
           <li><span class="check">✓</span> Progress tracking between sessions</li>
         </ul>
         <a href="#contact" class="pricing-cta">Get monthly consulting</a>
@@ -1302,14 +1320,15 @@
       <div class="pricing-card reveal">
         <div class="pricing-tier">Tier 3</div>
         <div class="pricing-name">The Full Ascent</div>
-        <div class="pricing-sub">A full-scope engagement built around one significant transformation — custom deliverables, end-to-end support, priced per project.</div>
+        <div class="pricing-sub">A full-scope, one-to-one engagement. I design the systems with you, help you put them in place, and stay until they run without me. Priced per project.</div>
         <div class="pricing-divider"></div>
         <ul class="pricing-features">
-          <li><span class="check">✓</span> One-to-one project scoping session</li>
-          <li><span class="check">✓</span> Regular check-ins throughout</li>
-          <li><span class="check">✓</span> Custom deliverables and plans</li>
-          <li><span class="check">✓</span> End-to-end support</li>
-          <li><span class="check">✓</span> Post-project follow-up</li>
+          <li><span class="check">✓</span> Custom solutions built around your school, not a template</li>
+          <li><span class="check">✓</span> Full implementation of systems, not just a plan</li>
+          <li><span class="check">✓</span> Admin workflows and automations for enrolment, billing and reminders</li>
+          <li><span class="check">✓</span> Performance monitoring: the few numbers worth checking every month</li>
+          <li><span class="check">✓</span> Marketing packages that have worked in my own school</li>
+          <li><span class="check">✓</span> Front-office training and written procedures for your admin team</li>
         </ul>
         <a href="#contact" class="pricing-cta">Discuss a project</a>
       </div>
