@@ -102,7 +102,7 @@
 </script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -115,7 +115,7 @@
     --white: #FFFFFF;
     --ink: #1A1F2E;
     --border: #E4E8EF;
-    --serif: 'Newsreader', Georgia, serif;
+    --display: 'Space Grotesk', system-ui, sans-serif;
     --sans: 'DM Sans', system-ui, sans-serif;
   }
 
@@ -141,7 +141,7 @@
     height: 64px;
   }
   .nav-logo {
-    font-family: var(--serif);
+    font-family: var(--display);
     font-weight: 500;
     font-size: 1.25rem;
     color: var(--grey);
@@ -255,7 +255,7 @@
     .hero-photo-link .hero-portrait { transition: none; }
   }
   .photo-name {
-    font-family: var(--serif);
+    font-family: var(--display);
     font-size: clamp(1.35rem, 2.2vw, 1.75rem);
     font-weight: 400;
     color: var(--grey);
@@ -281,7 +281,7 @@
     background: var(--yellow);
   }
   .hero h1 {
-    font-family: var(--serif);
+    font-family: var(--display);
     font-weight: 600;
     font-size: clamp(2.6rem, 4.5vw, 4rem);
     line-height: 1.1;
@@ -305,7 +305,7 @@
   }
 
   .hero h1 em {
-    font-style: italic;
+    font-style: normal; /* Space Grotesk has no italic; colour carries the emphasis */
     color: var(--ink);
   }
   .hero p {
@@ -416,7 +416,7 @@
     background: var(--yellow);
   }
   .section-header h2 {
-    font-family: var(--serif);
+    font-family: var(--display);
     font-weight: 600;
     font-size: clamp(1.9rem, 3vw, 2.6rem);
     color: var(--grey);
@@ -455,7 +455,7 @@
   }
   .stage-card.featured .stage-card-accent { background: var(--yellow); }
   .stage-card-num {
-    font-family: var(--serif);
+    font-family: var(--display);
     font-weight: 500;
     font-size: 2.8rem;
     color: var(--border);
@@ -564,7 +564,7 @@
     position: sticky; top: 100px;
   }
   .how-callout h3 {
-    font-family: var(--serif);
+    font-family: var(--display);
     font-weight: 600;
     font-size: 1.7rem;
     margin-bottom: 16px;
@@ -580,7 +580,7 @@
   .callout-stats { display: flex; flex-direction: column; gap: 20px; margin-bottom: 36px; }
   .callout-stat { display: flex; align-items: baseline; gap: 12px; }
   .callout-stat-num {
-    font-family: var(--serif);
+    font-family: var(--display);
     font-weight: 500;
     font-size: 2rem;
     color: var(--yellow);
@@ -685,7 +685,7 @@
   }
   .pricing-card.featured .pricing-tier { color: var(--grey); }
   .pricing-name {
-    font-family: var(--serif);
+    font-family: var(--display);
     font-weight: 500;
     font-size: 1.6rem;
     color: var(--grey);
@@ -768,7 +768,7 @@
   }
   .testimonial-card blockquote::before {
     content: '\201C';
-    font-family: var(--serif);
+    font-family: var(--display);
     font-weight: 500;
     font-size: 2.5rem;
     color: var(--yellow);
@@ -857,7 +857,7 @@
     box-shadow: 0 8px 24px rgba(252,190,26,0.2);
   }
   .accent-card-num {
-    font-family: var(--serif);
+    font-family: var(--display);
     font-weight: 500;
     font-size: 2.5rem;
     color: var(--ink);
@@ -869,7 +869,7 @@
     margin-top: 4px;
   }
   .about-text h2 {
-    font-family: var(--serif);
+    font-family: var(--display);
     font-weight: 600;
     font-size: clamp(1.9rem, 2.5vw, 2.4rem);
     color: var(--grey);
@@ -911,7 +911,7 @@
     align-items: start;
   }
   .contact-left h2 {
-    font-family: var(--serif);
+    font-family: var(--display);
     font-weight: 600;
     font-size: clamp(2rem, 3vw, 2.8rem);
     color: var(--white);
@@ -956,7 +956,7 @@
     padding: 40px;
   }
   .contact-form-card h3 {
-    font-family: var(--serif);
+    font-family: var(--display);
     font-weight: 600;
     font-size: 1.4rem;
     color: var(--grey);
@@ -1030,7 +1030,7 @@
     flex-wrap: wrap;
   }
   .footer-logo {
-    font-family: var(--serif);
+    font-family: var(--display);
     font-weight: 500;
     font-size: 1.1rem;
     color: var(--white);
