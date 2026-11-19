@@ -111,7 +111,7 @@
     --yellow-light: #FEF3C7;
     --grey: #405678;
     --grey-light: #EEF1F5;
-    --grey-mid: #8898AA;
+    --grey-mid: #56677E; /* darkened from #8898AA to pass 4.5:1 on white and light grey */
     --white: #FFFFFF;
     --ink: #1A1F2E;
     --border: #E4E8EF;
@@ -228,6 +228,31 @@
     max-width: 600px;
     aspect-ratio: 3 / 2;
     object-position: center 30%;
+  }
+  /* Hero photo: framed link to About, slight zoom that grows on hover */
+  .hero-photo-link {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    overflow: hidden;
+    border-radius: 16px;
+    border: 8px solid rgba(255,255,255,0.92);
+    box-shadow: 0 20px 48px rgba(26,31,46,0.16);
+    cursor: pointer;
+  }
+  .hero-photo-link .hero-portrait {
+    max-width: none;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    transform: scale(1.08);
+    transition: transform 0.6s ease;
+  }
+  .hero-photo-link:hover .hero-portrait,
+  .hero-photo-link:focus-visible .hero-portrait { transform: scale(1.15); }
+  .hero-photo-link:focus-visible { outline: 3px solid var(--grey); outline-offset: 4px; }
+  @media (prefers-reduced-motion: reduce) {
+    .hero-photo-link .hero-portrait { transition: none; }
   }
   .photo-name {
     font-family: var(--serif);
@@ -375,14 +400,20 @@
 
   /* ─── SECTION WRAPPER ─── */
   section { padding: 96px 5vw; }
+  section[id] { scroll-margin-top: 64px; } /* keep headings clear of the sticky nav when jumping to a section */
   .section-inner { max-width: 1200px; margin: 0 auto; }
   .section-header { max-width: 560px; margin-bottom: 60px; }
   .section-tag {
     font-size: 0.75rem; font-weight: 600;
     letter-spacing: 0.1em; text-transform: uppercase;
-    color: var(--yellow);
+    color: #8A5F00; /* dark gold: yellow text failed contrast on light backgrounds */
     margin-bottom: 12px;
-    display: block;
+    display: flex; align-items: center; gap: 10px;
+  }
+  .section-tag::before {
+    content: "";
+    width: 22px; height: 3px; border-radius: 2px;
+    background: var(--yellow);
   }
   .section-header h2 {
     font-family: var(--serif);
@@ -902,10 +933,10 @@
   .contact-highlight-icon {
     width: 36px; height: 36px;
     border-radius: 8px;
-    background: rgba(255,255,255,0.08);
-    border: 1px solid rgba(255,255,255,0.12);
+    background: var(--yellow-light);
+    border: 1px solid rgba(255,255,255,0.6);
     display: flex; align-items: center; justify-content: center;
-    font-size: 0.9rem;
+    font-size: 1rem;
     flex-shrink: 0;
   }
   .contact-highlight-text strong {
@@ -917,7 +948,7 @@
   }
   .contact-highlight-text span {
     font-size: 0.8rem;
-    opacity: 0.55;
+    opacity: 0.8;
   }
 
   .contact-form-card {
@@ -1025,6 +1056,7 @@
   /* ─── RESPONSIVE ─── */
   @media (max-width: 1080px) {
     .hero-portrait { max-width: 440px; border-width: 6px; }
+    .hero-photo-link { max-width: 480px; border-width: 6px; }
   }
 
   @media (max-width: 900px) {
@@ -1055,6 +1087,7 @@
     .hero p { font-size: 1rem; margin-bottom: 28px; }
     .hero-actions { flex-direction: column; align-items: flex-start; gap: 14px; }
     .hero-portrait { border-width: 5px; border-radius: 14px; }
+    .hero-photo-link { border-width: 5px; border-radius: 14px; }
     .stages-grid { grid-template-columns: 1fr; }
     .form-row { grid-template-columns: 1fr; }
   }
@@ -1105,7 +1138,9 @@
     </div>
     <div class="hero-media">
       <!-- Recital photo: photo consent must be confirmed for every student pictured -->
+      <a href="#about" class="hero-photo-link" aria-label="About Christian Bideau">
       <img class="hero-portrait hero-portrait--group" src="/images/recital.jpg" srcset="/images/recital-800.jpg 800w, /images/recital.jpg 1600w" sizes="(max-width: 900px) 100vw, 560px" width="1600" height="1068" alt="Christian Bideau with a group of music students after a recital" loading="eager" fetchpriority="high">
+      </a>
       <p class="photo-name">Christian Bideau</p>
     </div>
     <!-- <div class="hero-visual reveal">
@@ -1156,7 +1191,7 @@
     <div class="section-header reveal">
       <span class="section-tag">Who I help</span>
       <h2>Growth looks different at every stage. So does the help you need. </h2>
-      <p>The challenges that come with growth are predictable — but only if you've seen them before. I have. All of them</p>
+      <p>The challenges that come with growth are predictable — but only if you've seen them before. I have. All of them.</p>
     </div>
     <div class="stages-grid">
       <div class="stage-card reveal">
