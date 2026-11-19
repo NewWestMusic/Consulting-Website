@@ -3,7 +3,106 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Studio Consulting — Break Through Every Stage</title>
+<title>Music School Consulting for Studio Owners | Studio Ascent</title>
+<meta name="description" content="Music school consulting from Christian Bideau, who grew New West Music to 700+ students. Practical help to go independent, hire teachers and scale your studio.">
+<!-- TODO: when the own domain is chosen, replace https://consulting-website-rho.vercel.app/ here, in og:url, og:image, the JSON-LD below, robots.txt and sitemap.xml -->
+<link rel="canonical" href="https://consulting-website-rho.vercel.app/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#405678">
+
+<!-- Open Graph / social sharing -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Studio Ascent">
+<meta property="og:locale" content="en_CA">
+<meta property="og:url" content="https://consulting-website-rho.vercel.app/">
+<meta property="og:title" content="Music School Consulting for Studio Owners | Studio Ascent">
+<meta property="og:description" content="I grew New West Music from first lesson to 700+ students. Now I help music teachers and school owners scale with less chaos and more freedom.">
+<!-- TODO: replace with a purpose-made 1200x630 share image hosted on this site -->
+<meta property="og:image" content="https://newwestmusic.ca/wp-content/uploads/2017/09/alfonso_arnold-0991-e1506306883334.jpg">
+<meta property="og:image:alt" content="Christian Bideau, founder of Studio Ascent">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Music School Consulting for Studio Owners | Studio Ascent">
+<meta name="twitter:description" content="I grew New West Music from first lesson to 700+ students. Now I help music teachers and school owners scale with less chaos and more freedom.">
+<meta name="twitter:image" content="https://newwestmusic.ca/wp-content/uploads/2017/09/alfonso_arnold-0991-e1506306883334.jpg">
+
+<!-- Structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://consulting-website-rho.vercel.app/#christian",
+      "name": "Christian Bideau",
+      "jobTitle": "Music school consultant",
+      "image": "https://newwestmusic.ca/wp-content/uploads/2017/09/alfonso_arnold-0991-e1506306883334.jpg",
+      "url": "https://consulting-website-rho.vercel.app/",
+      "founder": {
+        "@type": "Organization",
+        "name": "New West Music",
+        "url": "https://newwestmusic.ca/"
+      }
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://consulting-website-rho.vercel.app/#business",
+      "name": "Studio Ascent",
+      "description": "Consulting for music teachers and music school owners: going independent, hiring a first team of teachers, growing past 200–300 students, and refining a 500+ student operation.",
+      "url": "https://consulting-website-rho.vercel.app/",
+      "image": "https://newwestmusic.ca/wp-content/uploads/2017/09/alfonso_arnold-0991-e1506306883334.jpg",
+      "founder": { "@id": "https://consulting-website-rho.vercel.app/#christian" },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "New Westminster",
+        "addressRegion": "BC",
+        "addressCountry": "CA"
+      },
+      "knowsAbout": ["Music school management", "Music teacher business", "Student enrolment and retention", "Hiring music teachers"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Consulting services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "CAD",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Free discovery call",
+              "description": "A 15-minute call to understand your situation and point you in the right direction."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "The Hot Seat",
+              "description": "A 60-minute video session focused on one specific challenge or decision, with session notes sent after."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Monthly Ascent",
+              "description": "Two video calls per month, email support, resource templates and progress tracking as you push through your next growth stage."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "The Full Ascent",
+              "description": "A full-scope engagement built around one significant transformation, with custom deliverables and end-to-end support, priced per project."
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
+</script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -163,10 +262,16 @@
    .hero h2 {
     font-family: var(--sans);
     font-size: 1.3rem;
-    line-height: 1.1;
-    color: var(--yellow);
+    line-height: 1.3;
+    color: var(--grey);
+    font-weight: 600;
     letter-spacing: -0.02em;
     margin-bottom: 24px;
+    /* Yellow text on white failed contrast (about 1.7:1); keep yellow as an underline accent */
+    text-decoration: underline;
+    text-decoration-color: var(--yellow);
+    text-decoration-thickness: 4px;
+    text-underline-offset: 7px;
   }
 
   .hero h1 em {
@@ -948,7 +1053,7 @@
       </div>
     </div>
     <div class="hero-media">
-      <img class="hero-portrait" src="https://newwestmusic.ca/wp-content/uploads/2017/09/alfonso_arnold-0991-e1506306883334.jpg" alt="Christian Bideau" loading="lazy">
+      <img class="hero-portrait" src="https://newwestmusic.ca/wp-content/uploads/2017/09/alfonso_arnold-0991-e1506306883334.jpg" alt="Christian Bideau, music school consultant and founder of New West Music" loading="eager" fetchpriority="high">
       <p class="photo-name">Christian Bideau</p>
     </div>
     <!-- <div class="hero-visual reveal">
