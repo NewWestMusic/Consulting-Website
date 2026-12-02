@@ -39,7 +39,7 @@ Known issues to fix:
 - No structured data. Add JSON-LD for Person (Christian Bideau), ProfessionalService, and the services offered
 - No `robots.txt` or `sitemap.xml`
 - Only one page on a vercel.app subdomain. Plan: own domain, then dedicated pages per service and per growth stage, plus a blog/resources section
-- Testimonials (Sarah R., Marcus K., Jamie L.) and the claim "consulted with music schools across multiple countries" must be verified as real before launch. Replace or remove them if they are placeholders.
+- Testimonials (Sarah R., Marcus K., Jamie L.) are placeholders and are commented out, along with the Results nav link. Restore both only with real client quotes. The "consulted with music schools across multiple countries" credential is also commented out until Christian confirms it.
 - Hero `<h2>` in yellow on white has low contrast; check accessibility
 - Both portrait images use `loading="lazy"`; the hero image is above the fold and should load eagerly
 
