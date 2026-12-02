@@ -793,34 +793,52 @@
     text-align: center;
   }
   .pricing-alt a { color: var(--grey); font-weight: 600; }
-  .pricing-privacy {
-    margin-top: 32px;
-    font-size: 0.8rem;
-    color: var(--grey-mid);
+  .trust-note {
+    margin: 56px auto 0;
+    max-width: 620px;
+    display: flex; gap: 14px; align-items: flex-start;
+    text-align: left;
+  }
+  .trust-icon { color: var(--grey); flex-shrink: 0; margin-top: 2px; }
+  .trust-note p { font-size: 0.9rem; color: var(--grey-mid); line-height: 1.6; }
+  .trust-note .trust-title { color: var(--grey); font-weight: 600; font-size: 0.95rem; margin-bottom: 2px; }
+  .pricing-footnote {
+    margin-top: 36px;
     text-align: center;
-    max-width: 640px;
-    margin-inline: auto;
+    font-size: 0.78rem;
+    color: var(--grey-mid);
   }
-  .summary-band {
-    margin-top: 32px;
-    background: var(--yellow-light);
-    border-radius: 14px;
-    padding: 24px 32px;
+  .pricing-links {
+    margin-top: 6px;
+    text-align: center;
+    font-size: 0.78rem;
+    color: var(--grey-mid);
   }
-  .summary-band h3 { font-size: 1.05rem; font-weight: 700; color: var(--ink); margin-bottom: 6px; }
-  .summary-band p { font-size: 0.9rem; color: var(--grey); line-height: 1.6; }
-  .policies {
-    margin-top: 40px;
-    border-top: 1px solid var(--border);
-    padding-top: 32px;
+  .pricing-links a { color: var(--grey-mid); text-decoration: underline; text-underline-offset: 2px; }
+  .pricing-links a:hover { color: var(--grey); }
+  .pricing-links span { margin: 0 8px; }
+  .policy-dialog {
+    margin: auto;
+    border: none; border-radius: 16px; padding: 0;
+    width: min(640px, 92vw); max-height: 85vh;
+    color: var(--grey);
+    box-shadow: 0 24px 80px rgba(26,31,46,0.25);
   }
-  .policies h3 { font-size: 1rem; font-weight: 700; color: var(--grey); margin-bottom: 18px; }
-  .policies-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
-  .policies h4 { font-size: 0.875rem; font-weight: 600; color: var(--grey); margin-bottom: 8px; }
-  .policies ul { list-style: disc; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; }
-  .policies li { font-size: 0.825rem; color: var(--grey-mid); line-height: 1.55; }
-  .policies a { color: var(--grey); }
-  @media (max-width: 900px) { .policies-grid { grid-template-columns: 1fr; gap: 20px; } }
+  .policy-dialog::backdrop { background: rgba(26,31,46,0.45); }
+  .policy-dialog-inner { padding: 36px 36px 32px; overflow-y: auto; max-height: 85vh; }
+  .policy-dialog h2 { font-family: var(--display); font-weight: 600; font-size: 1.35rem; margin-bottom: 18px; }
+  .policy-dialog h3 { font-size: 0.95rem; font-weight: 600; margin: 22px 0 8px; }
+  .policy-dialog ul { padding-left: 18px; display: flex; flex-direction: column; gap: 6px; }
+  .policy-dialog li, .policy-dialog p { font-size: 0.875rem; color: var(--grey-mid); line-height: 1.6; }
+  .policy-dialog a { color: var(--grey); }
+  .policy-dialog .policy-section { padding: 0; }
+  .policy-section + .policy-section { margin-top: 32px; padding-top: 28px; border-top: 1px solid var(--border); }
+  .policy-close {
+    position: sticky; top: 0; float: right;
+    background: var(--grey-light); border: none; border-radius: 50%;
+    width: 34px; height: 34px; font-size: 1.1rem; cursor: pointer; color: var(--grey);
+  }
+  .policy-close:focus-visible, .pricing-links a:focus-visible { outline: 3px solid var(--grey); outline-offset: 2px; }
   .sr-only {
     position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
     overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
@@ -1467,7 +1485,7 @@
           <li><span class="check" aria-hidden="true">✓</span> Pre-session review of your business questionnaire</li>
           <li><span class="check" aria-hidden="true">✓</span> Personalized advice on your specific challenges</li>
           <li><span class="check" aria-hidden="true">✓</span> Practical recommendations and clear next steps</li>
-          <li><span class="check" aria-hidden="true">✓</span> A personalized written action summary after the session</li>
+          <li><span class="check" aria-hidden="true">✓</span> Personalized post-session action summary with key recommendations and practical next steps</li>
           <li><span class="check" aria-hidden="true">✓</span> No ongoing commitment</li>
         </ul>
         <p class="pricing-ideal"><strong>Ideal for:</strong> Owners looking for clarity on a specific challenge or decision.</p>
@@ -1516,34 +1534,16 @@
       </div>
     </div>
 
-    <div class="summary-band reveal">
-      <h3>Leave with more than advice.</h3>
-      <p>Your Hot Seat session includes a personalized action summary outlining key recommendations and practical next steps, so you can move forward with clarity and confidence.</p>
-    </div>
-
-    <p class="pricing-privacy">Prices include tax. Booking buttons open my scheduling page in a new tab. Your business is your business. Your answers help me prepare for our conversation and will be treated confidentially. Please do not include private student or payment information.</p>
-
-    <div id="policies" class="policies reveal">
-      <h3>Booking policies</h3>
-      <div class="policies-grid">
-        <div>
-          <h4>The Hot Seat (paid session)</h4>
-          <ul>
-            <li>Free rescheduling with at least 72 hours' notice.</li>
-            <li>Cancellations or rescheduling requests within 72 hours of the session, and no-shows, forfeit the session fee.</li>
-            <li>Need to cancel with at least 72 hours' notice? Email me at <a href="mailto:christian@studioascentconsulting.com">christian@studioascentconsulting.com</a>.<!-- TODO: confirm refund wording for cancellations with 72+ hours' notice --></li>
-            <li>If I need to cancel, you'll be offered a replacement session or a full refund.</li>
-          </ul>
-        </div>
-        <div>
-          <h4>Free intro and discovery calls</h4>
-          <ul>
-            <li>Please cancel or reschedule at least 48 hours before your call.</li>
-            <li>For late changes or a missed call, email me to arrange a new time. No fee applies.</li>
-          </ul>
-        </div>
+    <div class="trust-note reveal">
+      <svg class="trust-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/><path d="M9.5 12l1.8 1.8L15 10"/></svg>
+      <div>
+        <p class="trust-title">Your business is your business.</p>
+        <p>Every conversation is treated with discretion and confidentiality, so you can openly discuss your challenges, ambitions and opportunities.</p>
       </div>
     </div>
+
+    <p class="pricing-footnote">All prices are in CAD and include applicable taxes.</p>
+    <p class="pricing-links"><a href="#policies" data-policy="booking">Booking &amp; cancellation policies</a> <span aria-hidden="true">·</span> <a href="#privacy" data-policy="privacy">Privacy policy</a></p>
   </div>
 </section>
 
@@ -1788,6 +1788,65 @@ Cal.config.forwardQueryParams = true;
     entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
   }, { threshold: 0.1 });
   revealEls.forEach(el => observer.observe(el));
+</script>
+
+<!-- Booking and privacy policies (opened from the links under the pricing cards; Cal.com descriptions link to /#policies) -->
+<dialog id="policy-dialog" class="policy-dialog" aria-labelledby="policy-booking-title">
+  <div class="policy-dialog-inner">
+    <button type="button" class="policy-close" aria-label="Close policies">×</button>
+    <section class="policy-section" id="policy-booking">
+      <h2 id="policy-booking-title">Booking &amp; cancellation policies</h2>
+      <h3>The Hot Seat (paid session)</h3>
+      <ul>
+        <li>Free rescheduling with at least 72 hours' notice.</li>
+        <li>Cancellations or rescheduling requests within 72 hours of the session, and no-shows, forfeit the session fee.</li>
+        <li>Need to cancel with at least 72 hours' notice? Email me at <a href="mailto:christian@studioascentconsulting.com">christian@studioascentconsulting.com</a>.<!-- TODO: confirm refund terms for cancellations with 72+ hours' notice --></li>
+        <li>If I need to cancel, you'll be offered a replacement session or a full refund.</li>
+        <li>Payment is taken when you book. Your session is confirmed once payment succeeds.</li>
+      </ul>
+      <h3>Free intro and discovery calls</h3>
+      <ul>
+        <li>Please cancel or reschedule at least 48 hours before your call.</li>
+        <li>For late changes or a missed call, email me to arrange a new time. No fee applies.</li>
+      </ul>
+    </section>
+    <section class="policy-section" id="policy-privacy">
+      <h2>Privacy policy</h2>
+      <!-- TODO: owner to review this privacy policy before relying on it -->
+      <p>Your business is your business. Here is what happens to the information you share.</p>
+      <h3>What I collect</h3>
+      <p>When you book, you give your name, email address and your answers to the booking questions. For The Hot Seat, payment is handled by Stripe; I never see or store your card details.</p>
+      <h3>How it's used</h3>
+      <p>Only to prepare for our conversation, manage your booking and follow up with you, including your action summary for The Hot Seat. I don't sell or share your information, and I don't add you to a mailing list.</p>
+      <h3>Where it's kept</h3>
+      <p>Bookings and answers are stored by Cal.com, my scheduling service, and booking emails reach my inbox. Access is limited to me.</p>
+      <h3>Your choices</h3>
+      <p>Please don't include private student or payment information in your answers. To see, correct or delete what you've shared, email <a href="mailto:christian@studioascentconsulting.com">christian@studioascentconsulting.com</a>.</p>
+    </section>
+  </div>
+</dialog>
+<script>
+(function () {
+  var dlg = document.getElementById('policy-dialog');
+  if (!dlg || typeof dlg.showModal !== 'function') return;
+  function openPolicy(which) {
+    if (!dlg.open) dlg.showModal();
+    var target = document.getElementById(which === 'privacy' ? 'policy-privacy' : 'policy-booking');
+    var inner = dlg.querySelector('.policy-dialog-inner');
+    inner.scrollTop = which === 'privacy' ? target.offsetTop - 20 : 0;
+  }
+  document.querySelectorAll('[data-policy]').forEach(function (a) {
+    a.addEventListener('click', function (e) { e.preventDefault(); openPolicy(a.getAttribute('data-policy')); });
+  });
+  dlg.querySelector('.policy-close').addEventListener('click', function () { dlg.close(); });
+  dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+  function fromHash() {
+    if (location.hash === '#policies') openPolicy('booking');
+    else if (location.hash === '#privacy') openPolicy('privacy');
+  }
+  window.addEventListener('hashchange', fromHash);
+  fromHash();
+})();
 </script>
 </body>
 </html>
