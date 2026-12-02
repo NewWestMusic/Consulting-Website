@@ -72,18 +72,27 @@
           },
           {
             "@type": "Offer",
+            "price": "140",
+            "priceCurrency": "CAD",
+            "url": "https://cal.com/christian-bideau-821zvl/hot-seat",
             "itemOffered": {
               "@type": "Service",
               "name": "The Hot Seat",
-              "description": "A 60-minute one-to-one video session focused on one specific challenge or decision, with session notes sent after."
+              "description": "A 60-minute private video consultation on a specific challenge or decision, with a pre-session review of your business questionnaire and clear next steps."
             }
           },
           {
             "@type": "Offer",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "600",
+              "priceCurrency": "CAD",
+              "unitText": "MONTH"
+            },
             "itemOffered": {
               "@type": "Service",
               "name": "Monthly Ascent",
-              "description": "Two one-to-one video calls per month, email support, resource templates and progress tracking as you push through your next growth stage."
+              "description": "Two private 60-minute strategy sessions per month, targeted audits of priority areas, practical fixes, agreed action plans and email support between sessions."
             }
           },
           {
@@ -91,7 +100,7 @@
             "itemOffered": {
               "@type": "Service",
               "name": "The Full Ascent",
-              "description": "A full-scope one-to-one engagement: custom systems designed and implemented with you, including procedures, admin workflows and automations, performance monitoring, marketing packages, and curriculum development for private and group lessons. Priced per project."
+              "description": "An in-depth assessment, tailored project roadmap and hands-on implementation of custom deliverables, with team training, documentation and agreed post-launch support. Custom project pricing."
             }
           }
         ]
@@ -734,7 +743,7 @@
     background: var(--yellow-light);
   }
   .pricing-cta {
-    margin-top: 32px;
+    margin-top: 20px;
     display: block;
     text-align: center;
     text-decoration: none;
@@ -753,6 +762,49 @@
     color: var(--ink);
   }
   .pricing-card.featured .pricing-cta:hover { opacity: 0.88; }
+  .pricing-cta:focus-visible,
+  .pricing-alt a:focus-visible { outline: 3px solid var(--grey); outline-offset: 3px; }
+  .pricing-price {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 12px;
+  }
+  .pricing-price span { font-weight: 400; color: var(--grey-mid); font-size: 0.9rem; }
+  .pricing-tagline {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--grey);
+    margin-bottom: 8px;
+  }
+  .pricing-ideal {
+    margin-top: 24px;
+    font-size: 0.825rem;
+    color: var(--grey-mid);
+    line-height: 1.5;
+  }
+  .pricing-ideal strong { color: var(--grey); }
+  .pricing-cta .new-tab { font-size: 0.8em; margin-left: 4px; }
+  .pricing-alt {
+    margin-top: 14px;
+    font-size: 0.8rem;
+    color: var(--grey-mid);
+    line-height: 1.5;
+    text-align: center;
+  }
+  .pricing-alt a { color: var(--grey); font-weight: 600; }
+  .pricing-privacy {
+    margin-top: 32px;
+    font-size: 0.8rem;
+    color: var(--grey-mid);
+    text-align: center;
+    max-width: 640px;
+    margin-inline: auto;
+  }
+  .sr-only {
+    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+    overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+  }
 
   /* ─── TESTIMONIALS ─── */
   #results { background: var(--grey-light); }
@@ -1267,7 +1319,7 @@
             <div class="how-step-icon">2</div>
             <div class="how-step-content">
               <h4>Choose the right format based on your needs</h4>
-              <p>Based on your stage and goals, we agree on the level of engagement that makes sense — hourly, monthly, or a project package.</p>
+              <p>Based on your stage and goals, we agree on the level of engagement that makes sense — a single session, monthly support, or a project.</p>
             </div>
           </div>
           <div class="how-step reveal">
@@ -1322,7 +1374,7 @@
     <div class="section-header reveal">
       <span class="section-tag">Services</span>
       <h2>Three ways to work together</h2>
-      <p>Pick the format that matches where you are and what you need right now.</p>
+      <p>Whether you need help overcoming a specific challenge, ongoing support to grow your school, or someone to help bring bigger changes to life, choose the level of support that feels right for your business.</p>
     </div>
 
     <div class="discovery-banner reveal">
@@ -1333,53 +1385,75 @@
       <a href="#contact" class="btn-dark">Book the free discovery call</a>
     </div>
 
+    <!--
+      Booking links (hosted Cal.com pages). Change them here if the events move:
+        The Hot Seat     https://cal.com/christian-bideau-821zvl/hot-seat
+        Monthly Ascent   https://cal.com/christian-bideau-821zvl/monthly-ascent
+        The Full Ascent  https://cal.com/christian-bideau-821zvl/full-ascent
+      Alternative-time email: christian@studioascentconsulting.com
+    -->
     <div class="pricing-grid">
       <div class="pricing-card reveal">
         <div class="pricing-tier">Tier 1</div>
         <div class="pricing-name">The Hot Seat</div>
-        <div class="pricing-sub">Targeted help when you have a specific challenge or decision to work through.</div>
+        <div class="pricing-price">$140 CAD <span>/ 60-minute session</span></div>
+        <div class="pricing-tagline">Expert guidance. Clear direction. Practical next steps.</div>
+        <div class="pricing-sub">Feeling stuck or unsure what to do next? Get an experienced perspective on the challenges facing your music school, and leave with a clearer plan for moving forward.</div>
         <div class="pricing-divider"></div>
         <ul class="pricing-features">
-          <li><span class="check">✓</span> 60-minute one-to-one video session</li>
-          <li><span class="check">✓</span> Focused on your specific problem</li>
-          <li><span class="check">✓</span> Leave with clear fixes and suggestions to put in place right away</li>
-          <li><span class="check">✓</span> Session notes sent after</li>
+          <li><span class="check" aria-hidden="true">✓</span> 60-minute private video consultation</li>
+          <li><span class="check" aria-hidden="true">✓</span> Pre-session review of your business questionnaire</li>
+          <li><span class="check" aria-hidden="true">✓</span> Personalized advice on your specific challenges</li>
+          <li><span class="check" aria-hidden="true">✓</span> Practical recommendations and clear next steps</li>
+          <li><span class="check" aria-hidden="true">✓</span> No ongoing commitment</li>
         </ul>
-        <a href="#contact" class="pricing-cta">Enquire about hourly rate</a>
+        <p class="pricing-ideal"><strong>Ideal for:</strong> Owners looking for clarity on a specific challenge or decision.</p>
+        <a href="https://cal.com/christian-bideau-821zvl/hot-seat" class="pricing-cta" target="_blank" rel="noopener">Book Your Session<span class="new-tab" aria-hidden="true">↗</span><span class="sr-only"> for The Hot Seat (opens in a new tab)</span></a>
+        <p class="pricing-alt">Can't find a time that works for you? <a href="mailto:christian@studioascentconsulting.com?subject=The%20Hot%20Seat%20-%20Alternative%20Booking%20Time">Email me</a> and we'll find a time that fits your schedule. I aim to reply within one business day.</p>
       </div>
 
       <div class="pricing-card featured reveal">
-        <div class="popular-badge">Most popular</div>
+        <div class="popular-badge">Ongoing support</div>
         <div class="pricing-tier">Tier 2</div>
         <div class="pricing-name">Monthly Ascent</div>
-        <div class="pricing-sub">Ongoing support and accountability as you push through your next growth stage.</div>
+        <div class="pricing-price">$600 CAD <span>/ month</span></div>
+        <div class="pricing-tagline">Ongoing support. Tailored solutions. Meaningful progress.</div>
+        <div class="pricing-sub">Work together each month to understand what is holding your school back, uncover opportunities and make practical improvements tailored to your business.</div>
         <div class="pricing-divider"></div>
         <ul class="pricing-features">
-          <li><span class="check">✓</span> 2 one-to-one video calls per month</li>
-          <li><span class="check">✓</span> Fixes for your enrolment, retention or staffing, not generic advice</li>
-          <li><span class="check">✓</span> Unlimited email support</li>
-          <li><span class="check">✓</span> The models and templates I use in my own schools</li>
-          <li><span class="check">✓</span> Progress tracking between sessions</li>
+          <li><span class="check" aria-hidden="true">✓</span> Two private 60-minute strategy sessions per month</li>
+          <li><span class="check" aria-hidden="true">✓</span> Targeted custom audits of priority areas in your business</li>
+          <li><span class="check" aria-hidden="true">✓</span> Practical fixes for enrolment, retention, pricing, marketing or staffing</li>
+          <li><span class="check" aria-hidden="true">✓</span> Tailored resources, recommendations and agreed action plans</li>
+          <li><span class="check" aria-hidden="true">✓</span> Review of progress and ongoing refinement</li>
+          <li><span class="check" aria-hidden="true">✓</span> Email support between sessions</li>
         </ul>
-        <a href="#contact" class="pricing-cta">Get monthly consulting</a>
+        <p class="pricing-ideal"><strong>Ideal for:</strong> Owners who want consistent support to grow their school and build a stronger business.</p>
+        <a href="https://cal.com/christian-bideau-821zvl/monthly-ascent" class="pricing-cta" target="_blank" rel="noopener">Let’s Talk<span class="new-tab" aria-hidden="true">↗</span><span class="sr-only"> about Monthly Ascent (free 15-minute call, opens in a new tab)</span></a>
+        <p class="pricing-alt">None of these times work for you? <a href="mailto:christian@studioascentconsulting.com?subject=Monthly%20Ascent%20-%20Alternative%20Call%20Time">Email me</a> and we'll find another time to connect. I aim to reply within one business day.</p>
       </div>
 
       <div class="pricing-card reveal">
         <div class="pricing-tier">Tier 3</div>
         <div class="pricing-name">The Full Ascent</div>
-        <div class="pricing-sub">A full-scope, one-to-one engagement. I design the systems with you, help you put them in place, and stay until they run without me. Priced per project.</div>
+        <div class="pricing-price">Custom project pricing</div>
+        <div class="pricing-tagline">From ideas to real implementation.</div>
+        <div class="pricing-sub">Ready to make bigger changes? We work with you to design and put the right solutions in place, helping you build a stronger school and a business with lasting value.</div>
         <div class="pricing-divider"></div>
         <ul class="pricing-features">
-          <li><span class="check">✓</span> Custom solutions built around your school</li>
-          <li><span class="check">✓</span> Full implementation of systems and procedures</li>
-          <li><span class="check">✓</span> Admin workflows and automations for enrolment, billing and reminders</li>
-          <li><span class="check">✓</span> Performance monitoring for enrolment, retention, revenue and teacher load</li>
-          <li><span class="check">✓</span> Marketing packages that have worked in my own schools</li>
-          <li><span class="check">✓</span> A structured curriculum for private and group lessons, so every teacher teaches to the same standard</li>
+          <li><span class="check" aria-hidden="true">✓</span> In-depth assessment and a tailored project roadmap</li>
+          <li><span class="check" aria-hidden="true">✓</span> Custom deliverables built around your school’s needs</li>
+          <li><span class="check" aria-hidden="true">✓</span> Hands-on development and implementation</li>
+          <li><span class="check" aria-hidden="true">✓</span> Projects may include enrolment, marketing, retention, staffing or operational improvements</li>
+          <li><span class="check" aria-hidden="true">✓</span> Team training, documentation and agreed post-launch support</li>
         </ul>
-        <a href="#contact" class="pricing-cta">Discuss a project</a>
+        <p class="pricing-ideal"><strong>Ideal for:</strong> Owners ready to make significant changes with hands-on help.</p>
+        <a href="https://cal.com/christian-bideau-821zvl/full-ascent" class="pricing-cta" target="_blank" rel="noopener">Discuss Your Project<span class="new-tab" aria-hidden="true">↗</span><span class="sr-only"> (free 30-minute call, opens in a new tab)</span></a>
+        <p class="pricing-alt">None of these times work for you? <a href="mailto:christian@studioascentconsulting.com?subject=The%20Full%20Ascent%20-%20Alternative%20Call%20Time">Email me</a> and we'll find another time to connect. I aim to reply within one business day.</p>
       </div>
     </div>
+
+    <p class="pricing-privacy">Prices include tax. Booking buttons open my scheduling page in a new tab. Your answers are used to prepare for your consultation and manage your booking. Please do not include confidential student or payment information.</p>
   </div>
 </section>
 
