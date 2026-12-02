@@ -806,6 +806,47 @@
     overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
   }
 
+  /* ─── WHAT I'VE BUILT (proof section, sits where testimonials were) ─── */
+  #systems { background: var(--grey-light); }
+  #systems .section-header { max-width: 720px; }
+  .systems-intro p {
+    color: var(--grey-mid);
+    font-size: 1.05rem;
+    line-height: 1.7;
+    margin-bottom: 14px;
+  }
+  .systems-intro p.systems-lead { color: var(--grey); font-weight: 600; font-size: 1.15rem; }
+  .systems-intro p.systems-close { color: var(--grey); font-weight: 600; margin-bottom: 0; }
+  .systems-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+  .system-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 30px 28px;
+  }
+  .system-num {
+    font-size: 0.75rem; font-weight: 600;
+    letter-spacing: 0.1em;
+    color: #8A5F00;
+    margin-bottom: 14px;
+  }
+  .system-card h3 {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: var(--grey);
+    letter-spacing: -0.01em;
+    line-height: 1.3;
+    margin-bottom: 10px;
+  }
+  .system-card p { font-size: 0.9rem; color: var(--grey-mid); line-height: 1.6; }
+  @media (max-width: 1080px) { .systems-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 560px)  { .systems-grid { grid-template-columns: 1fr; } }
+
   /* ─── TESTIMONIALS ─── */
   #results { background: var(--grey-light); }
   .testimonials-grid {
@@ -1179,6 +1220,7 @@
     <li><a href="#stages">Who I help</a></li>
     <li><a href="#how">How it works</a></li>
     <li><a href="#services">Services</a></li>
+    <li><a href="#systems">What I've built</a></li>
     <!-- <li><a href="#results">Results</a></li> TODO: restore with real testimonials -->
     <li><a href="#about">About</a></li>
   </ul>
@@ -1511,6 +1553,57 @@
 </section>
 -->
 
+<!-- WHAT I'VE BUILT — real systems from my own school, shown instead of testimonials until real client quotes exist -->
+<section id="systems">
+  <div class="section-inner">
+    <div class="section-header systems-intro reveal">
+      <span class="section-tag">What I've built</span>
+      <h2>A better way to run your music school.</h2>
+      <p class="systems-lead">Growing your music school should bring you more freedom, not more headaches.</p>
+      <p>Over the years, I’ve developed practical solutions to some of the most frustrating challenges music school owners face — attracting and retaining students, developing a strong teaching team, simplifying administration and understanding the financial health of the business.</p>
+      <p>Imagine knowing exactly where your enquiries stand, understanding why students leave, generating an entire month’s tuition calculations at the click of a button, and seeing how today’s decisions could shape the future value of your school.</p>
+      <p>These aren’t theoretical strategies. They’re real solutions I’ve developed and implemented in my own music school.</p>
+      <p>Whether you’re trying to reach your next enrolment milestone or building a business that can eventually thrive without you, the right foundations make all the difference.</p>
+      <p class="systems-close">Here’s a glimpse of what’s possible.</p>
+    </div>
+
+    <!-- TODO: operations showcase video (≈90 s, 16:9) goes here once approved. Use a <video> with captions track and poster frame. -->
+
+    <div class="systems-grid">
+      <div class="system-card reveal">
+        <div class="system-num">01</div>
+        <h3>Turn enquiries into enrolments</h3>
+        <p>Let families book their own introductory lessons, manage enquiries from first contact to registration, automate follow-ups and understand what’s driving conversions.</p>
+      </div>
+      <div class="system-card reveal">
+        <div class="system-num">02</div>
+        <h3>Keep students for longer</h3>
+        <p>Understand why students leave, identify warning signs, gather meaningful feedback and uncover opportunities to improve retention.</p>
+      </div>
+      <div class="system-card reveal">
+        <div class="system-num">03</div>
+        <h3>Simplify monthly billing</h3>
+        <p>Generate an entire school’s tuition amounts at the click of a button, accounting for individual rates, lesson schedules, holidays and billing adjustments.</p>
+      </div>
+      <div class="system-card reveal">
+        <div class="system-num">04</div>
+        <h3>Build a stronger teaching team</h3>
+        <p>Develop a culture of continuous improvement through lesson observations, meaningful feedback, mentoring and a more consistent student experience.</p>
+      </div>
+      <div class="system-card reveal">
+        <div class="system-num">05</div>
+        <h3>Know what your business is really worth</h3>
+        <p>Understand your margins, forecast revenue, evaluate growth opportunities and make informed decisions that build long-term business value.</p>
+      </div>
+      <div class="system-card reveal">
+        <div class="system-num">06</div>
+        <h3>Reclaim your time</h3>
+        <p>Simplify scheduling, automate routine communications and reduce the repetitive administrative work that keeps you from focusing on what matters most.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ABOUT -->
 <section id="about">
   <div class="section-inner">
@@ -1634,6 +1727,7 @@ Cal.config.forwardQueryParams = true;
   <ul class="footer-links">
     <li><a href="#stages">Who I help</a></li>
     <li><a href="#services">Services</a></li>
+    <li><a href="#systems">What I've built</a></li>
     <li><a href="#about">About</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
