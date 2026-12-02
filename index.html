@@ -635,7 +635,7 @@
   .callout-principles strong { color: var(--white); font-weight: 600; }
 
   /* ─── SERVICES / PRICING ─── */
-  #services { background: var(--white); }
+  #services { background: var(--grey-light); }
   .discovery-banner {
     background: var(--yellow);
     border-radius: 14px;
@@ -677,6 +677,7 @@
     gap: 24px;
   }
   .pricing-card {
+    background: var(--white);
     border: 1px solid var(--border);
     border-radius: 16px;
     padding: 36px 32px;
@@ -702,6 +703,7 @@
     padding: 4px 10px;
     border-radius: 100px;
   }
+  .pricing-illus { width: 52px; height: 52px; display: block; margin-bottom: 18px; }
   .pricing-tier {
     font-size: 0.75rem; font-weight: 600;
     letter-spacing: 0.1em; text-transform: uppercase;
@@ -848,43 +850,45 @@
   }
 
   /* ─── WHAT I'VE BUILT (proof section, sits where testimonials were) ─── */
-  #systems { background: var(--grey-light); }
+  #systems { background: #242830; }
+  #systems .section-tag { color: var(--yellow); }
+  #systems .section-header h2 { color: #FAFAFA; }
   #systems .section-header { max-width: 720px; }
   .systems-intro p {
-    color: var(--grey-mid);
+    color: #D0D5DE;
     font-size: 1.05rem;
     line-height: 1.7;
     margin-bottom: 14px;
   }
-  .systems-intro p.systems-lead { color: var(--grey); font-weight: 600; font-size: 1.15rem; }
-  .systems-intro p.systems-close { color: var(--grey); font-weight: 600; margin-bottom: 0; }
+  .systems-intro p.systems-lead { color: #FAFAFA; font-weight: 600; font-size: 1.15rem; }
+  .systems-intro p.systems-close { color: #FAFAFA; font-weight: 600; margin-bottom: 0; }
   .systems-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 24px;
   }
   .system-card {
-    background: var(--white);
-    border: 1px solid var(--border);
+    background: #2D323B;
+    border: 1px solid rgba(255,255,255,0.08);
     border-radius: 14px;
     padding: 30px 28px;
   }
   .system-num {
     font-size: 0.75rem; font-weight: 600;
     letter-spacing: 0.1em;
-    color: #8A5F00;
+    color: var(--yellow);
     margin-bottom: 14px;
   }
   .system-card h3 {
     font-family: var(--display);
     font-weight: 600;
     font-size: 1.2rem;
-    color: var(--grey);
+    color: #FAFAFA;
     letter-spacing: -0.01em;
     line-height: 1.3;
     margin-bottom: 10px;
   }
-  .system-card p { font-size: 0.9rem; color: var(--grey-mid); line-height: 1.6; }
+  .system-card p { font-size: 0.9rem; color: #D0D5DE; line-height: 1.6; }
   @media (max-width: 1080px) { .systems-grid { grid-template-columns: repeat(2, 1fr); } }
   @media (max-width: 560px)  { .systems-grid { grid-template-columns: 1fr; } }
 
@@ -1046,7 +1050,7 @@
 
   /* ─── CONTACT / CTA ─── */
   #contact {
-    background: var(--grey);
+    background: #242830;
     color: var(--white);
     padding: 96px 5vw;
   }
@@ -1069,7 +1073,7 @@
   .contact-left h2 span { color: var(--yellow); }
   .contact-left p {
     font-size: 0.95rem;
-    opacity: 0.65;
+    color: #D0D5DE;
     line-height: 1.75;
     margin-bottom: 36px;
   }
@@ -1080,8 +1084,8 @@
   .contact-highlight-icon {
     width: 36px; height: 36px;
     border-radius: 8px;
-    background: var(--white);
-    color: var(--grey);
+    background: rgba(255,255,255,0.08);
+    color: var(--yellow);
     display: flex; align-items: center; justify-content: center;
     flex-shrink: 0;
   }
@@ -1094,7 +1098,7 @@
   }
   .contact-highlight-text span {
     font-size: 0.8rem;
-    opacity: 0.8;
+    color: #D0D5DE;
   }
 
   .contact-form-card {
@@ -1482,6 +1486,7 @@
     -->
     <div class="pricing-grid">
       <div class="pricing-card reveal">
+        <svg class="pricing-illus" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="28" cy="36" r="22" fill="#EEF1F5" stroke="#405678" stroke-width="2"/><circle cx="28" cy="36" r="14" fill="#fff" stroke="#405678" stroke-width="2"/><circle cx="28" cy="36" r="6" fill="#FCBE1A"/><path d="M28 36L52 12" stroke="#405678" stroke-width="2" stroke-linecap="round"/><path d="M46 8l1 7 7 1M50 4l1 7 7 1" fill="none" stroke="#405678" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
         <div class="pricing-tier">Tier 1</div>
         <div class="pricing-name">The Hot Seat</div>
         <div class="pricing-price">$140 CAD <span>/ 60-minute session</span></div>
@@ -1503,6 +1508,7 @@
 
       <div class="pricing-card featured reveal">
         <div class="popular-badge">Ongoing support</div>
+        <svg class="pricing-illus" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect x="10" y="40" width="9" height="14" rx="1" fill="#EEF1F5" stroke="#405678" stroke-width="2"/><rect x="24" y="32" width="9" height="22" rx="1" fill="#EEF1F5" stroke="#405678" stroke-width="2"/><rect x="38" y="24" width="9" height="30" rx="1" fill="#FEF3C7" stroke="#405678" stroke-width="2"/><path d="M6 54h52" stroke="#405678" stroke-width="2" stroke-linecap="round"/><path d="M8 30l14-10 10 6 22-16" fill="none" stroke="#405678" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="54" cy="10" r="5" fill="#FCBE1A"/></svg>
         <div class="pricing-tier">Tier 2</div>
         <div class="pricing-name">Monthly Ascent</div>
         <div class="pricing-price">$600 CAD <span>/ month</span></div>
@@ -1523,6 +1529,7 @@
       </div>
 
       <div class="pricing-card reveal">
+        <svg class="pricing-illus" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="50" cy="14" r="6" fill="#FCBE1A"/><path d="M4 54L24 22l8 12 6-8 22 28z" fill="#EEF1F5" stroke="#405678" stroke-width="2" stroke-linejoin="round"/><path d="M38 26l9 14" stroke="#405678" stroke-width="2" stroke-linecap="round"/><path d="M24 22V8" stroke="#405678" stroke-width="2" stroke-linecap="round"/><path d="M24 8h10l-3 4 3 4H24" fill="#FCBE1A" stroke="#405678" stroke-width="2" stroke-linejoin="round"/><path d="M18 32l6-10 6 9-3-2-3 3-3-2z" fill="#fff" stroke="#405678" stroke-width="1.5" stroke-linejoin="round"/></svg>
         <div class="pricing-tier">Tier 3</div>
         <div class="pricing-name">The Full Ascent</div>
         <div class="pricing-price">Custom project pricing</div>
@@ -1770,7 +1777,7 @@ Cal.config.forwardQueryParams = true;
     calLink: "christian-bideau-821zvl/15min",
   });
 
-  Cal.ns["15min"]("ui", {"hideEventTypeDetails":false,"layout":"month_view"});
+  Cal.ns["15min"]("ui", {"hideEventTypeDetails":false,"layout":"month_view","cssVarsPerTheme":{"light":{"cal-brand":"#FCBE1A","cal-brand-text":"#1A1F2E"}}});
   </script>
   <!-- Cal inline embed code ends -->
   </div>
