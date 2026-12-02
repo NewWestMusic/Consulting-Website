@@ -801,6 +801,26 @@
     max-width: 640px;
     margin-inline: auto;
   }
+  .summary-band {
+    margin-top: 32px;
+    background: var(--yellow-light);
+    border-radius: 14px;
+    padding: 24px 32px;
+  }
+  .summary-band h3 { font-size: 1.05rem; font-weight: 700; color: var(--ink); margin-bottom: 6px; }
+  .summary-band p { font-size: 0.9rem; color: var(--grey); line-height: 1.6; }
+  .policies {
+    margin-top: 40px;
+    border-top: 1px solid var(--border);
+    padding-top: 32px;
+  }
+  .policies h3 { font-size: 1rem; font-weight: 700; color: var(--grey); margin-bottom: 18px; }
+  .policies-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+  .policies h4 { font-size: 0.875rem; font-weight: 600; color: var(--grey); margin-bottom: 8px; }
+  .policies ul { list-style: disc; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; }
+  .policies li { font-size: 0.825rem; color: var(--grey-mid); line-height: 1.55; }
+  .policies a { color: var(--grey); }
+  @media (max-width: 900px) { .policies-grid { grid-template-columns: 1fr; gap: 20px; } }
   .sr-only {
     position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
     overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
@@ -1447,11 +1467,12 @@
           <li><span class="check" aria-hidden="true">✓</span> Pre-session review of your business questionnaire</li>
           <li><span class="check" aria-hidden="true">✓</span> Personalized advice on your specific challenges</li>
           <li><span class="check" aria-hidden="true">✓</span> Practical recommendations and clear next steps</li>
+          <li><span class="check" aria-hidden="true">✓</span> A personalized written action summary after the session</li>
           <li><span class="check" aria-hidden="true">✓</span> No ongoing commitment</li>
         </ul>
         <p class="pricing-ideal"><strong>Ideal for:</strong> Owners looking for clarity on a specific challenge or decision.</p>
         <a href="https://cal.com/christian-bideau-821zvl/hot-seat" class="pricing-cta" target="_blank" rel="noopener">Book Your Session<span class="new-tab" aria-hidden="true">↗</span><span class="sr-only"> for The Hot Seat (opens in a new tab)</span></a>
-        <p class="pricing-alt">Can't find a time that works for you? <a href="mailto:christian@studioascentconsulting.com?subject=The%20Hot%20Seat%20-%20Alternative%20Booking%20Time">Email me</a> and we'll find a time that fits your schedule. I aim to reply within one business day.</p>
+        <p class="pricing-alt">Can't find a time that works for you? <a href="mailto:christian@studioascentconsulting.com?subject=The%20Hot%20Seat%20%E2%80%94%20Alternative%20Booking%20Time">Email me</a> and we'll find a time that fits your schedule. I aim to reply within one business day.</p>
       </div>
 
       <div class="pricing-card featured reveal">
@@ -1472,7 +1493,7 @@
         </ul>
         <p class="pricing-ideal"><strong>Ideal for:</strong> Owners who want consistent support to grow their school and build a stronger business.</p>
         <a href="https://cal.com/christian-bideau-821zvl/monthly-ascent" class="pricing-cta" target="_blank" rel="noopener">Let’s Talk<span class="new-tab" aria-hidden="true">↗</span><span class="sr-only"> about Monthly Ascent (free 15-minute call, opens in a new tab)</span></a>
-        <p class="pricing-alt">None of these times work for you? <a href="mailto:christian@studioascentconsulting.com?subject=Monthly%20Ascent%20-%20Alternative%20Call%20Time">Email me</a> and we'll find another time to connect. I aim to reply within one business day.</p>
+        <p class="pricing-alt">None of these times work for you? <a href="mailto:christian@studioascentconsulting.com?subject=Monthly%20Ascent%20%E2%80%94%20Alternative%20Call%20Time">Email me</a> and we'll find another time to connect. I aim to reply within one business day.</p>
       </div>
 
       <div class="pricing-card reveal">
@@ -1491,11 +1512,38 @@
         </ul>
         <p class="pricing-ideal"><strong>Ideal for:</strong> Owners ready to make significant changes with hands-on help.</p>
         <a href="https://cal.com/christian-bideau-821zvl/full-ascent" class="pricing-cta" target="_blank" rel="noopener">Discuss Your Project<span class="new-tab" aria-hidden="true">↗</span><span class="sr-only"> (free 30-minute call, opens in a new tab)</span></a>
-        <p class="pricing-alt">None of these times work for you? <a href="mailto:christian@studioascentconsulting.com?subject=The%20Full%20Ascent%20-%20Alternative%20Call%20Time">Email me</a> and we'll find another time to connect. I aim to reply within one business day.</p>
+        <p class="pricing-alt">None of these times work for you? <a href="mailto:christian@studioascentconsulting.com?subject=The%20Full%20Ascent%20%E2%80%94%20Alternative%20Call%20Time">Email me</a> and we'll find another time to connect. I aim to reply within one business day.</p>
       </div>
     </div>
 
-    <p class="pricing-privacy">Prices include tax. Booking buttons open my scheduling page in a new tab. Your answers are used to prepare for your consultation and manage your booking. Please do not include confidential student or payment information.</p>
+    <div class="summary-band reveal">
+      <h3>Leave with more than advice.</h3>
+      <p>Your Hot Seat session includes a personalized action summary outlining key recommendations and practical next steps, so you can move forward with clarity and confidence.</p>
+    </div>
+
+    <p class="pricing-privacy">Prices include tax. Booking buttons open my scheduling page in a new tab. Your business is your business. Your answers help me prepare for our conversation and will be treated confidentially. Please do not include private student or payment information.</p>
+
+    <div id="policies" class="policies reveal">
+      <h3>Booking policies</h3>
+      <div class="policies-grid">
+        <div>
+          <h4>The Hot Seat (paid session)</h4>
+          <ul>
+            <li>Free rescheduling with at least 72 hours' notice.</li>
+            <li>Cancellations or rescheduling requests within 72 hours of the session, and no-shows, forfeit the session fee.</li>
+            <li>Need to cancel with at least 72 hours' notice? Email me at <a href="mailto:christian@studioascentconsulting.com">christian@studioascentconsulting.com</a>.<!-- TODO: confirm refund wording for cancellations with 72+ hours' notice --></li>
+            <li>If I need to cancel, you'll be offered a replacement session or a full refund.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Free intro and discovery calls</h4>
+          <ul>
+            <li>Please cancel or reschedule at least 48 hours before your call.</li>
+            <li>For late changes or a missed call, email me to arrange a new time. No fee applies.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
