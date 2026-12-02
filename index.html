@@ -101,9 +101,19 @@
 }
 </script>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/hurme3-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/hurme3-600.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+  /* Brand font: Hurme Geometric Sans 3 (self-hosted, Latin subset) */
+  @font-face { font-family: "Hurme Geometric Sans 3"; src: url("/fonts/hurme3-300.woff2") format("woff2"); font-weight: 300; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Hurme Geometric Sans 3"; src: url("/fonts/hurme3-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Hurme Geometric Sans 3"; src: url("/fonts/hurme3-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+  /* Hurme has no Medium; weight 500 (logo, display numbers) uses SemiBold */
+  @font-face { font-family: "Hurme Geometric Sans 3"; src: url("/fonts/hurme3-600.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Hurme Geometric Sans 3"; src: url("/fonts/hurme3-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Hurme Geometric Sans 3"; src: url("/fonts/hurme3-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Hurme Geometric Sans 3"; src: url("/fonts/hurme3-900.woff2") format("woff2"); font-weight: 900; font-style: normal; font-display: swap; }
+
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
   :root {
@@ -115,8 +125,8 @@
     --white: #FFFFFF;
     --ink: #1A1F2E;
     --border: #E4E8EF;
-    --display: 'Space Grotesk', system-ui, sans-serif;
-    --sans: 'DM Sans', system-ui, sans-serif;
+    --display: 'Hurme Geometric Sans 3', system-ui, sans-serif;
+    --sans: 'Hurme Geometric Sans 3', system-ui, sans-serif;
   }
 
   html { scroll-behavior: smooth; }
