@@ -196,6 +196,7 @@
 
   /* ─── HERO ─── */
   .hero {
+    background: #242830; /* deep blue-charcoal */
     min-height: calc(100vh - 64px);
     display: flex; align-items: center;
     padding: 80px 5vw;
@@ -208,9 +209,10 @@
     width: 520px;
     height: 520px;
     border-radius: 50%;
-    background: var(--yellow-light);
-    opacity: 0.55;
+    background: var(--yellow);
+    opacity: 0.05;
     pointer-events: none;
+    display: none; /* decorative circle reads as a muddy blob on the charcoal background */
   }
   .hero-grid {
     display: grid;
@@ -269,7 +271,7 @@
   }
   .hero-photo-link:hover .hero-portrait,
   .hero-photo-link:focus-visible .hero-portrait { transform: scale(1.15); }
-  .hero-photo-link:focus-visible { outline: 3px solid var(--grey); outline-offset: 4px; }
+  .hero-photo-link:focus-visible { outline: 3px solid var(--yellow); outline-offset: 4px; }
   @media (prefers-reduced-motion: reduce) {
     .hero-photo-link .hero-portrait { transition: none; }
   }
@@ -277,7 +279,7 @@
     font-family: var(--display);
     font-size: clamp(1.35rem, 2.2vw, 1.75rem);
     font-weight: 400;
-    color: var(--grey);
+    color: #D0D5DE;
     letter-spacing: -0.02em;
     line-height: 1.2;
     text-align: left;
@@ -302,34 +304,33 @@
   .hero h1 {
     font-family: var(--display);
     font-weight: 600;
-    font-size: clamp(2.6rem, 4.5vw, 4rem);
-    line-height: 1.1;
-    color: var(--grey);
+    font-size: clamp(2.3rem, 3.8vw, 3.05rem);
+    line-height: 1.08;
+    color: #FAFAFA;
     letter-spacing: -0.02em;
     margin-bottom: 24px;
   }
-   .hero h2 {
+  .hero-benefits {
+    display: flex; flex-wrap: wrap; align-items: center;
+    gap: 10px 28px;
     font-family: var(--sans);
-    font-size: 1.3rem;
+    font-size: 1.15rem;
     line-height: 1.3;
-    color: var(--grey);
     font-weight: 600;
-    letter-spacing: -0.02em;
+    letter-spacing: -0.01em;
+    color: #FAFAFA;
     margin-bottom: 24px;
-    /* Yellow text on white failed contrast (about 1.7:1); keep yellow as an underline accent */
-    text-decoration: underline;
-    text-decoration-color: var(--yellow);
-    text-decoration-thickness: 4px;
-    text-underline-offset: 7px;
   }
+  .benefit { display: inline-flex; align-items: center; gap: 10px; }
+  .benefit-icon { color: var(--yellow); flex-shrink: 0; }
 
   .hero h1 em {
-    font-style: normal; /* Space Grotesk has no italic; colour carries the emphasis */
-    color: var(--ink);
+    font-style: normal; /* colour carries the emphasis */
+    color: var(--yellow);
   }
   .hero p {
     font-size: 1.1rem;
-    color: var(--grey-mid);
+    color: #D0D5DE;
     line-height: 1.7;
     max-width: 440px;
     margin-bottom: 40px;
@@ -359,6 +360,8 @@
     transition: opacity 0.2s;
   }
   .btn-ghost:hover { opacity: 0.7; }
+  .hero .btn-ghost { color: #FAFAFA; font-weight: 600; }
+  .hero .btn-primary:focus-visible, .hero .btn-ghost:focus-visible { outline: 3px solid #FAFAFA; outline-offset: 3px; }
 
   .hero-visual {
     position: relative;
@@ -1224,11 +1227,16 @@
 
   @media (max-width: 560px) {
     section { padding: 64px 5vw; }
-    .hero { padding: 40px 5vw 52px; }
-    .hero h1 { font-size: clamp(2.2rem, 9vw, 2.8rem); }
-    .hero h2 { font-size: 1.1rem; }
-    .hero p { font-size: 1rem; margin-bottom: 28px; }
-    .hero-actions { flex-direction: column; align-items: flex-start; gap: 14px; }
+    .hero { padding: 32px 22px 44px; }
+    .hero-grid { gap: 32px; }
+    .hero h1 { font-size: clamp(1.9rem, 10vw, 2.625rem); line-height: 1.1; margin-bottom: 18px; }
+    .hero-benefits { flex-direction: column; align-items: flex-start; gap: 8px; font-size: 1.05rem; margin-bottom: 18px; }
+    .benefit-icon { width: 20px; height: 20px; }
+    .hero p { font-size: 1rem; line-height: 1.6; margin-bottom: 24px; }
+    .hero-actions { flex-direction: column; align-items: stretch; gap: 4px; }
+    .hero-actions .btn-primary { width: 100%; min-height: 48px; display: flex; align-items: center; justify-content: center; text-align: center; }
+    .hero-actions .btn-ghost { align-self: center; padding: 16px 4px 2px; }
+    .hero-media { max-width: 100%; }
     .hero-portrait { border-width: 5px; border-radius: 14px; }
     .hero-photo-link { border-width: 5px; border-radius: 14px; }
     .stages-grid { grid-template-columns: 1fr; }
@@ -1271,9 +1279,9 @@
   <div class="hero-grid">
     <div class="hero-content">
       <!-- <div class="eyebrow"><span class="eyebrow-dot"></span> Music studio consulting</div> -->
-      <h1>Every studio<br>hits a ceiling.<br><em>Let's break yours.</em></h1>
+      <h1>Every studio hits a ceiling.<br><em>Let's break yours.</em></h1>
       <!-- <p>From your first solo student to a 500-person operation — I've built it, learned it, and now I help music teachers and schools push through the wall that's holding them back.</p> -->
-      <h2>More students. Less chaos. Real freedom.</h2>
+      <h2 class="hero-benefits"><span class="benefit"><svg class="benefit-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>More students.</span> <span class="benefit"><svg class="benefit-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/></svg>Less chaos.</span> <span class="benefit"><svg class="benefit-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Real freedom.</span></h2>
       <p>One-to-one help from someone who built a 700-student music school. Simple systems that work, at a fair price. No programs, no group calls, no upsells.</p>
       <div class="hero-actions">
         <a href="#contact" class="btn-primary">Book your free 15-min call</a>
