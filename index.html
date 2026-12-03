@@ -906,6 +906,47 @@
     grid-template-columns: repeat(3, 1fr);
     gap: 24px;
   }
+  .systems-panel {
+    background: #2A2E36;
+    border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 24px;
+    padding: 44px 32px 40px;
+  }
+  .systems-panel-tag {
+    display: block;
+    font-size: 0.8rem; font-weight: 600;
+    letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--yellow);
+    margin-bottom: 14px;
+  }
+  .systems-panel-title {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: clamp(1.5rem, 2.6vw, 2.1rem);
+    color: #FAFAFA;
+    letter-spacing: -0.015em;
+    line-height: 1.2;
+    margin-bottom: 14px;
+  }
+  .systems-panel-lead {
+    color: #D0D5DE; font-size: 1.05rem; line-height: 1.7;
+    max-width: 860px; margin-bottom: 30px;
+  }
+  .systems-panel .systems-grid { gap: 16px; }
+  .systems-panel .system-card { background: #353A45; }
+  .systems-panel-foot {
+    margin-top: 40px; padding-top: 36px;
+    border-top: 1px solid rgba(255,255,255,0.14);
+  }
+  .systems-panel-foot p { color: #D0D5DE; font-size: 1.05rem; line-height: 1.7; margin-bottom: 24px; }
+  .systems-panel-foot p.systems-panel-foot-title {
+    font-family: var(--display); font-weight: 600; font-size: 1.3rem;
+    color: #FAFAFA; margin-bottom: 10px;
+  }
+  @media (max-width: 560px) {
+    .systems-panel { padding: 30px 18px 28px; border-radius: 18px; }
+    .systems-panel-foot .btn-primary { display: block; text-align: center; }
+  }
   .system-card {
     background: #2D323B;
     border: 1px solid rgba(255,255,255,0.08);
@@ -1680,36 +1721,63 @@
       </div>
     </div>
 
-    <div class="systems-grid">
-      <div class="system-card reveal">
-        <svg class="system-icon" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
-        <h3>Turn more enquiries into enrolments</h3>
-        <p>Improve your marketing, let families book their own introductory lessons, manage enquiries from first contact to registration, automate follow-ups and understand what’s driving conversions.</p>
+    <div class="systems-panel reveal">
+      <span class="systems-panel-tag">From strategy to implementation</span>
+      <h3 class="systems-panel-title">Imagine what your music school could become.</h3>
+      <p class="systems-panel-lead">From attracting your next student to managing hundreds of them, discover practical solutions designed around the real challenges of running a music school.</p>
+
+      <div class="systems-grid">
+        <div class="system-card reveal">
+          <svg class="system-icon" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>
+          <h3>Attract &amp; convert more students</h3>
+          <p>Targeted marketing, stronger messaging, effective websites and measurable enrolment strategies.</p>
+        </div>
+        <div class="system-card reveal">
+          <svg class="system-icon" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
+          <h3>Professional management dashboards</h3>
+          <p>See the health of your business, identify blind spots and make informed decisions.</p>
+        </div>
+        <div class="system-card reveal">
+          <svg class="system-icon" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></svg>
+          <h3>Intelligent teacher-student matching</h3>
+          <p>AI-assisted tools to identify suitable teachers, available times and student needs.</p>
+        </div>
+        <div class="system-card reveal">
+          <svg class="system-icon" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg>
+          <h3>Build an exceptional teaching team</h3>
+          <p>Recruitment, performance insights, lesson observations and structured mentoring.</p>
+        </div>
+        <div class="system-card reveal">
+          <svg class="system-icon" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M12 5 9.04 7.96a2.17 2.17 0 0 0 0 3.08c.82.82 2.13.85 3 .07l2.07-1.9a2.82 2.82 0 0 1 3.79 0l2.96 2.66"/><path d="m18 15-2-2"/><path d="m15 18-2-2"/></svg>
+          <h3>Keep students for longer</h3>
+          <p>Understand withdrawals, strengthen engagement and improve the family experience.</p>
+        </div>
+        <div class="system-card reveal">
+          <svg class="system-icon" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h5"/><path d="M17.5 17.5 16 16.3V14"/><circle cx="16" cy="16" r="6"/></svg>
+          <h3>Optimize your teaching capacity</h3>
+          <p>Intelligent scheduling, waitlists, substitute teachers and make-up lesson management.</p>
+        </div>
+        <div class="system-card reveal">
+          <svg class="system-icon" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="8" x="3" y="3" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/><rect width="8" height="8" x="13" y="13" rx="2"/></svg>
+          <h3>Connect &amp; automate your operations</h3>
+          <p>Registration, student records, personalized communications and staff accountability.</p>
+        </div>
+        <div class="system-card reveal">
+          <svg class="system-icon" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg>
+          <h3>Simplify billing &amp; administration</h3>
+          <p>Tuition calculations, payment tracking and financial administration at scale.</p>
+        </div>
+        <div class="system-card reveal">
+          <svg class="system-icon" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16v5"/><path d="M16 14v7"/><path d="M20 10v11"/><path d="m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.708 0L2 15"/><path d="M4 18v3"/><path d="M8 14v7"/></svg>
+          <h3>Build a more valuable business</h3>
+          <p>Profitability analysis, growth forecasts, pricing strategies and long-term business valuation.</p>
+        </div>
       </div>
-      <div class="system-card reveal">
-        <svg class="system-icon" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M12 5 9.04 7.96a2.17 2.17 0 0 0 0 3.08c.82.82 2.13.85 3 .07l2.07-1.9a2.82 2.82 0 0 1 3.79 0l2.96 2.66"/><path d="m18 15-2-2"/><path d="m15 18-2-2"/></svg>
-        <h3>Keep students for longer</h3>
-        <p>Understand why students leave, identify warning signs, gather meaningful feedback and uncover opportunities to improve retention.</p>
-      </div>
-      <div class="system-card reveal">
-        <svg class="system-icon" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="20" x="4" y="2" rx="2"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg>
-        <h3>Simplify monthly billing and systems</h3>
-        <p>Build custom systems that fit how your school runs, such as generating an entire school’s tuition amounts at the click of a button, accounting for individual rates, lesson schedules, holidays and billing adjustments.</p>
-      </div>
-      <div class="system-card reveal">
-        <svg class="system-icon" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg>
-        <h3>Build a stronger teaching team</h3>
-        <p>Develop a culture of continuous improvement through lesson observations, meaningful feedback, mentoring and a more consistent student experience.</p>
-      </div>
-      <div class="system-card reveal">
-        <svg class="system-icon" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16v5"/><path d="M16 14v7"/><path d="M20 10v11"/><path d="m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.708 0L2 15"/><path d="M4 18v3"/><path d="M8 14v7"/></svg>
-        <h3>Know what your business is really worth</h3>
-        <p>Understand your margins, forecast revenue, evaluate growth opportunities and make informed decisions that build long-term business value.</p>
-      </div>
-      <div class="system-card reveal">
-        <svg class="system-icon" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-        <h3>Reclaim your time</h3>
-        <p>Simplify scheduling, automate routine communications and reduce the repetitive administrative work that keeps you from focusing on what matters most.</p>
+
+      <div class="systems-panel-foot">
+        <p class="systems-panel-foot-title">These aren’t theoretical possibilities.</p>
+        <p>They’re solutions I’ve developed in my own music school, adapted to the needs of yours.</p>
+        <a href="#contact" class="btn-primary">Let’s explore what’s possible for your school</a>
       </div>
     </div>
   </div>
