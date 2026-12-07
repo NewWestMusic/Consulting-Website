@@ -203,7 +203,7 @@
     font-size: 0.72rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase;
     padding: 4px 10px; border-radius: 999px; background: var(--grey-light); color: var(--grey);
   }
-  .badge.free { background: #E3F4EA; color: #1E6B3A; }
+  .badge.free { background: var(--grey); color: var(--white); }
   .badge.soon { background: var(--yellow-light); color: #8A5F00; }
   .product-card h3 {
     font-family: var(--display); font-weight: 600; font-size: 1.25rem;
