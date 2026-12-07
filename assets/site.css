@@ -254,3 +254,83 @@
     .card-grid { grid-template-columns: 1fr; }
     .note-band { padding: 24px; }
   }
+
+  /* ─── FEATURED FREE RESOURCE: ENROLMENT ROADMAP ─── */
+  .featured-free { padding: 0; overflow: hidden; margin-bottom: 24px; border-top: 4px solid var(--yellow); }
+  .featured-top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: stretch; }
+  .product-media.featured-media { margin: 0; width: 100%; height: 100%; border-radius: 0; border-bottom: none; border-right: 1px solid var(--border); }
+  .featured-intro { padding: 36px 36px 32px; display: flex; flex-direction: column; }
+  .featured-intro h3 { font-size: 1.5rem; }
+  .featured-actions { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: auto; }
+  .featured-actions .btn-primary { font-family: var(--sans); }
+  .roadmap-steps {
+    list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0; border-top: 1px solid var(--border);
+  }
+  .roadmap-step { display: flex; gap: 14px; padding: 26px 28px; border-right: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+  .roadmap-step:nth-child(3n) { border-right: none; }
+  .roadmap-num {
+    flex: none; width: 32px; height: 32px; border-radius: 50%;
+    background: var(--grey); color: var(--white); font-weight: 700; font-size: 0.9rem;
+    display: flex; align-items: center; justify-content: center; margin-top: 2px;
+  }
+  .roadmap-step:last-child .roadmap-num { background: var(--yellow); color: var(--ink); }
+  .roadmap-step h4 { font-family: var(--display); font-weight: 600; font-size: 1.05rem; color: var(--grey); line-height: 1.3; margin-bottom: 6px; }
+  .roadmap-step h4 span { display: block; font-family: var(--sans); font-weight: 500; font-size: 0.85rem; color: #8A5F00; margin-top: 2px; }
+  .roadmap-step p { font-size: 0.9rem; color: var(--grey-mid); line-height: 1.6; margin: 0; }
+  .roadmap-step a { color: var(--grey); font-weight: 600; white-space: nowrap; }
+  .roadmap-cta {
+    display: flex; gap: 20px; align-items: center; justify-content: space-between; flex-wrap: wrap;
+    padding: 24px 36px; background: var(--grey-light);
+  }
+  .roadmap-cta p { color: var(--grey-mid); font-size: 0.95rem; margin: 0; max-width: 720px; }
+  .roadmap-cta strong { color: var(--grey); }
+  .card-grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #email-scripts, #lesson-checklist, #enrolment-roadmap { scroll-margin-top: 84px; }
+
+  /* ─── DOWNLOAD FORM DIALOG ─── */
+  .lead-dialog {
+    border: none; border-radius: 18px; padding: 0; width: min(460px, calc(100vw - 32px));
+    max-height: calc(100vh - 32px); margin: auto; color: var(--ink); font-family: var(--sans);
+    box-shadow: 0 24px 80px rgba(26,31,46,0.25);
+  }
+  .lead-dialog::backdrop { background: rgba(26,31,46,0.5); }
+  .lead-dialog form, .lead-done { padding: 36px 34px 30px; }
+  .lead-close {
+    position: absolute; top: 14px; right: 14px; width: 36px; height: 36px; border-radius: 50%;
+    border: none; background: var(--grey-light); color: var(--grey); font-size: 1.3rem; cursor: pointer;
+  }
+  .lead-kicker { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #8A5F00; margin-bottom: 8px; }
+  .lead-dialog h2 { font-family: var(--display); font-weight: 600; font-size: 1.45rem; color: var(--grey); line-height: 1.25; margin-bottom: 8px; }
+  .lead-sub { color: var(--grey-mid); font-size: 0.95rem; margin-bottom: 22px; }
+  .lead-dialog label { display: block; font-size: 0.85rem; font-weight: 600; color: var(--grey); margin-bottom: 6px; }
+  .lead-dialog input[type=text], .lead-dialog input[type=email] {
+    width: 100%; font: inherit; font-size: 1rem; padding: 12px 14px; border: 1.5px solid var(--border);
+    border-radius: 8px; margin-bottom: 16px; color: var(--ink);
+  }
+  .lead-dialog input:focus-visible { outline: 3px solid var(--yellow); outline-offset: 1px; border-color: var(--grey); }
+  .lead-check { display: flex !important; gap: 10px; align-items: flex-start; font-weight: 400 !important; color: var(--grey-mid) !important; line-height: 1.5; margin: 2px 0 18px; }
+  .lead-check input { margin-top: 4px; width: 18px; height: 18px; flex: none; accent-color: var(--grey); }
+  .lead-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .lead-error { color: #A12A2A; font-size: 0.9rem; margin-bottom: 14px; }
+  .lead-submit, .lead-download { width: 100%; text-align: center; font-family: var(--sans); }
+  .lead-submit[disabled] { opacity: 0.6; cursor: wait; }
+  .lead-privacy { font-size: 0.8rem; color: var(--grey-mid); margin-top: 14px; text-align: center; }
+  .lead-privacy a { color: var(--grey); }
+  .lead-next { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--border); }
+  .lead-next p { font-size: 0.9rem; color: var(--grey-mid); margin-bottom: 10px; }
+  .lead-next strong { color: var(--grey); }
+
+  @media (max-width: 900px) {
+    .featured-top { grid-template-columns: 1fr; }
+    .product-media.featured-media { border-right: none; border-bottom: 1px solid var(--border); aspect-ratio: 16 / 10; }
+    .roadmap-steps { grid-template-columns: 1fr 1fr; }
+    .roadmap-step:nth-child(3n) { border-right: 1px solid var(--border); }
+    .roadmap-step:nth-child(2n) { border-right: none; }
+  }
+  @media (max-width: 560px) {
+    .featured-intro { padding: 26px 22px; }
+    .roadmap-steps, .card-grid.two { grid-template-columns: 1fr; }
+    .roadmap-step { border-right: none !important; padding: 22px; }
+    .roadmap-cta { padding: 22px; }
+  }
