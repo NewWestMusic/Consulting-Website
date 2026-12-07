@@ -221,6 +221,10 @@
   .product-list li::before { content: "✓"; position: absolute; left: 0; color: #8A5F00; font-weight: 700; }
   .product-meta { font-size: 0.85rem; color: var(--grey-mid); margin-bottom: 18px; }
   .product-meta strong { color: var(--grey); }
+  .price-options { list-style: none; display: flex; flex-direction: column; gap: 8px; margin-bottom: 22px; padding: 14px 16px; background: var(--grey-light); border-radius: 10px; }
+  .price-options li { font-size: 0.9rem; color: var(--grey-mid); line-height: 1.45; }
+  .price-options strong { font-family: var(--display); font-size: 1.15rem; color: var(--grey); }
+  .price-options span { display: block; font-size: 0.82rem; }
   .product-cta {
     margin-top: auto; display: block; text-align: center; text-decoration: none;
     font-weight: 600; font-size: 0.95rem; padding: 13px 20px; border-radius: 8px;
