@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog: Practical Guides for Music School Owners | Studio Ascent</title>
+<meta name="description" content="Practical articles for music teachers and school owners on enrolment, retention, pricing, hiring teachers and running a school that works without you.">
+<!-- TODO: remove noindex and add /blog/ to sitemap.xml once the first articles are published -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://www.studioascentconsulting.com/blog/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#405678">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo">Studio<span>.</span>Ascent</a>
+  <ul class="nav-links">
+    <li><a href="/#stages">Who I help</a></li>
+    <li><a href="/#services">Services</a></li>
+    <li><a href="/#systems">What I've built</a></li>
+    <li><a href="/store/">Store</a></li>
+    <li><a href="/blog/" aria-current="page">Blog</a></li>
+  </ul>
+  <a href="/#contact" class="nav-cta">Book free call</a>
+</nav>
+
+<header class="page-hero">
+  <div class="section-inner">
+    <div class="section-tag">Blog</div>
+    <h1>Practical guides for growing a music school.</h1>
+    <p>Straight answers to the questions owners ask me most, from what actually worked (and what didn't) in my own school.</p>
+  </div>
+</header>
+
+<main>
+<section>
+  <div class="section-inner">
+    <div class="chip-row" aria-label="Topics">
+      <span class="chip">Enrolment</span>
+      <span class="chip">Retention</span>
+      <span class="chip">Pricing</span>
+      <span class="chip">Teachers</span>
+      <span class="chip">Systems &amp; automation</span>
+      <span class="chip">Growth</span>
+    </div>
+
+    <!-- Planned first articles. Replace each card with a link to the published post. -->
+    <div class="card-grid">
+      <article class="product-card article-card reveal">
+        <div class="article-kicker">Enrolment</div>
+        <h3>The first 24 hours after an enquiry</h3>
+        <p>Why speed matters more than the perfect reply, and the simple follow-up sequence that turns more enquiries into introductory lessons.</p>
+        <span class="badge soon" style="align-self:flex-start;margin-top:auto">Coming soon</span>
+      </article>
+      <article class="product-card article-card reveal">
+        <div class="article-kicker">Retention</div>
+        <h3>Why students quit, and how to keep them longer</h3>
+        <p>The early warning signs of a withdrawal, and what to do before a family decides to leave.</p>
+        <span class="badge soon" style="align-self:flex-start;margin-top:auto">Coming soon</span>
+      </article>
+      <article class="product-card article-card reveal">
+        <div class="article-kicker">Pricing</div>
+        <h3>How to price music lessons without losing families</h3>
+        <p>Monthly plans, longer commitments and premium options: how to set rates that are fair to families and sustainable for you.</p>
+        <span class="badge soon" style="align-self:flex-start;margin-top:auto">Coming soon</span>
+      </article>
+    </div>
+
+    <div class="note-band reveal">
+      <div>
+        <h3>Start with the free resources</h3>
+        <p>An enrolment workflow, email scripts and an introductory lesson checklist from my own school.</p>
+      </div>
+      <a href="/store/#free" class="btn-primary">See the free resources</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <a href="/" class="footer-logo">Studio<span>.</span>Ascent</a>
+  <ul class="footer-links">
+    <li><a href="/#services">Services</a></li>
+    <li><a href="/store/">Store</a></li>
+    <li><a href="/blog/">Blog</a></li>
+    <li><a href="/#about">About</a></li>
+    <li><a href="/#contact">Contact</a></li>
+  </ul>
+  <span class="footer-copy">© 2026 Studio Ascent</span>
+</footer>
+
+<script>
+  const revealEls = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+  }, { threshold: 0.1 });
+  revealEls.forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
