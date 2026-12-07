@@ -197,6 +197,12 @@
     padding: 30px 28px; display: flex; flex-direction: column;
   }
   .product-card.paid { border-top: 4px solid var(--yellow); }
+  .product-media {
+    display: block; width: calc(100% + 56px); max-width: none; height: auto;
+    aspect-ratio: 16 / 10; object-fit: cover;
+    margin: -30px -28px 22px; border-radius: 12px 12px 0 0;
+    border-bottom: 1px solid var(--border); background: var(--grey-light);
+  }
   .product-icon { color: var(--grey); margin-bottom: 18px; display: block; }
   .product-badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
   .badge {
